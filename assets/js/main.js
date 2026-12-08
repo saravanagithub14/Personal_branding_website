@@ -70,27 +70,6 @@
     doc.head.appendChild(tag);
   }
 
-  /* ---------- Highlight the nav link for the section in view ---------- */
-  var sectionLinks = doc.querySelectorAll('.site-nav a[href^="#"]');
-  if ('IntersectionObserver' in window && sectionLinks.length) {
-    var byId = {};
-    sectionLinks.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        var link = byId[entry.target.id];
-        if (!link) return;
-        if (entry.isIntersecting) {
-          sectionLinks.forEach(function (a) { a.classList.remove('is-active'); });
-          link.classList.add('is-active');
-        }
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    Object.keys(byId).forEach(function (id) {
-      var el = doc.getElementById(id);
-      if (el) spy.observe(el);
-    });
-  }
-
   /* ---------- Gentle reveal on scroll ---------- */
   var reveals = doc.querySelectorAll('.reveal');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

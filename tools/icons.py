@@ -166,14 +166,15 @@ def test_page() -> None:
   <meta name="robots" content="noindex, nofollow">
   <title>Pixel icon test</title>
   <style>
-    :root {{ --ivory:#FAF6EC; --slate:#3F4650; --ink:#1E2F57; }}
-    body {{ margin:0; font:16px/1.4 "Times New Roman", serif; background:var(--ivory); color:var(--slate); }}
+    :root {{ --washi:#FFFCF0; --band:#8A4B0F; --sumi:#2E2210; --footer:#3F4650; }}
+    body {{ margin:0; font:16px/1.4 system-ui, sans-serif; background:var(--washi); color:var(--band); }}
     header {{ padding:24px 16px 8px; max-width:1200px; margin:0 auto; }}
-    h1 {{ margin:0 0 4px; color:var(--ink); }}
+    h1 {{ margin:0 0 4px; color:var(--sumi); }}
     section {{ padding:24px 16px; }}
     section > div {{ max-width:1200px; margin:0 auto; }}
-    .dark {{ background:var(--slate); color:var(--ivory); }}
-    .ink {{ background:var(--ink); color:var(--ivory); }}
+    .band {{ background:var(--band); color:var(--washi); }}
+    .sumi {{ background:var(--sumi); color:var(--washi); }}
+    .footer {{ background:var(--footer); color:var(--washi); }}
     h2 {{ margin:0 0 16px; font-size:18px; }}
     .grid {{ display:grid; grid-template-columns:repeat(auto-fill, minmax(120px, 1fr)); gap:8px; }}
     figure {{ margin:0; padding:12px; border:1px solid currentColor; border-color:rgba(127,127,127,.35); }}
@@ -190,13 +191,16 @@ def test_page() -> None:
     <h1>Pixel icon test</h1>
     <p>{len(names)} icons, each at 24px and 48px. Unknown name fallback: {unknown_demo}</p>
   </header>
-  <section><div><h2>Light: slate on ivory</h2><div class="grid">
+  <section><div><h2>Light: band brown on paper</h2><div class="grid">
 {cells}
   </div></div></section>
-  <section class="dark"><div><h2>Dark: ivory on slate</h2><div class="grid">
+  <section class="band"><div><h2>Dark: paper on band brown</h2><div class="grid">
 {cells}
   </div></div></section>
-  <section class="ink"><div><h2>Dark: ivory on ink blue</h2><div class="grid">
+  <section class="sumi"><div><h2>Dark: paper on ink brown (contact band)</h2><div class="grid">
+{cells}
+  </div></div></section>
+  <section class="footer"><div><h2>Footer: paper on slate</h2><div class="grid">
 {cells}
   </div></div></section>
 </body>

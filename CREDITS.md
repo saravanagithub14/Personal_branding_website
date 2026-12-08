@@ -30,4 +30,4 @@ SOFTWARE.
 
 ## Fonts
 
-Playfair Display and Tinos are served by Google Fonts under the SIL Open Font License 1.1.
+Hina Mincho and Noto Sans JP are served by Google Fonts under the SIL Open Font License 1.1.
