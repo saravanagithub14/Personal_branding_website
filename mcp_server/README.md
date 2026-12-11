@@ -59,7 +59,7 @@ Restart Claude Desktop after saving.
 | Variable | Default | Use |
 | --- | --- | --- |
 | `SITE_BASE_URL` | unset | The live domain, e.g. `https://example.com`. Once set, results include full URLs. |
-| `SITE_ROOT` | the repo root | Where the HTML pages live |
+| `SITE_ROOT` | the `site/` folder | Where the HTML pages live |
 
 ## Tests
 
@@ -78,7 +78,7 @@ The server relies on the page markup, so keep these class names if you restyle t
 | --- | --- | --- |
 | Experience | `experience.html` | `.timeline-group`, `.timeline-when`, `.timeline-org`, `.timeline-desc`, `.tags` |
 | Services and projects | `services.html`, `projects.html` | `li.service` cards |
-| FAQ | `ai-trainer-in-kerala/index.html` | `[data-faq-item]` |
+| FAQ | `ai-trainer-in-kerala.html` | `[data-faq-item]` |
 | Contact | `contact.html` | `mailto:` link, `wa.me` link, `.cities` list |
 
 If any of these change, the tests will fail and show what broke.

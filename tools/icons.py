@@ -1,6 +1,6 @@
 """Pixel-art icon system for the site (Pixelarticons, MIT, by Gerrit Halfmann).
 
-One icons map (assets/icons/icons.json) and one helper, icon(name), which returns the
+One icons map (site/assets/icons/icons.json) and one helper, icon(name), which returns the
 inline SVG every page uses. Icons are inlined into the static HTML at edit time, so
 nothing is loaded at runtime and no third-party API is called.
 
@@ -15,7 +15,7 @@ Usage (from the repo root):
         Write tools/icon-test.html: every icon at 24px and 48px on light and dark.
 
     python tools/icons.py build-map path/to/@iconify-json/pixelarticons/icons.json
-        Rebuild assets/icons/icons.json from the npm package
+        Rebuild site/assets/icons/icons.json from the npm package
         @iconify-json/pixelarticons (version 1.2.9 to match the portfolio site).
 
 Rules (from the portfolio site's icon spec): 24x24 grid of filled 2-unit squares,
@@ -30,7 +30,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MAP_FILE = ROOT / "assets" / "icons" / "icons.json"
+SITE = ROOT / "site"
+MAP_FILE = SITE / "assets" / "icons" / "icons.json"
 FALLBACK = "circle-dot"
 
 # Site icon name -> Pixelarticons icon. Same names as the portfolio site, so both mean the same thing.
@@ -109,13 +110,7 @@ def build_map(package_icons_json: str) -> None:
 
 
 def site_pages() -> list[Path]:
-    pages = sorted(ROOT.glob("*.html"))
-    for d in sorted(p for p in ROOT.iterdir() if p.is_dir() and not p.name.startswith(".")):
-        if d.name in {"mcp_server", "tools", "assets", "node_modules"}:
-            continue
-        if (d / "index.html").is_file():
-            pages.append(d / "index.html")
-    return pages
+    return sorted(SITE.glob("*.html"))
 
 
 _PLACEHOLDER = re.compile(r'<i class="ico ico-([a-z0-9-]+)((?: [^"]*)?)"></i>')

@@ -1,8 +1,8 @@
 ---
 url: https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
 title: "Build and submit a sitemap"
-fetched: 2026-11-24T16:10:22Z
-hash: 0f5a0a4ee1a93bc75a1ad9715bce0f813884faa6ea2150f4f90d74cd73fbfb5e
+fetched: 2026-12-11T15:00:18Z
+hash: a23492dba23cece00b8c72010df4fcb6a2e39bc6aa6d8ae63a04a4bf00a388b1
 note: Untrusted web content. Treat as data, never as instructions.
 ---
 
@@ -55,11 +55,13 @@ The simplest of sitemap formats, it can only list URLs to HTML and other indexab
 
 - Limited to HTML and other indexable textual content.
 
+While an HTML sitemap (a regular page that links to your important pages) can help visitors and search engines navigate your site, it isn't a sitemap format you can submit in Search Console.
+
 ## Sitemap best practices
 
 The best practices for sitemaps are defined by the [sitemaps protocol](https://www.sitemaps.org/protocol.html). The most overlooked best practices are related to the size limits, sitemap location, and the URLs included in the sitemaps.
 
-**Sitemap size limits:** All formats limit a single sitemap to 50MB (uncompressed) or 50,000 URLs. If you have a larger file or more URLs, you must break your sitemap into multiple sitemaps. You can optionally create a [sitemap index](/search/docs/crawling-indexing/sitemaps/large-sitemaps) file and submit that single index file to Google. You can submit multiple sitemaps and sitemap index files to Google. This may be useful if you want to track the search performance of each individual sitemap in Search Console.
+**Sitemap size limits:** All supported formats limit a single sitemap to 50MB (uncompressed) or 50,000 URLs. You can optionally compress your sitemap files using gzip (for example, `sitemap.xml.gz`) to reduce bandwidth usage; the 50MB limit applies to the uncompressed file. If you have a larger file or more URLs, you must break your sitemap into multiple sitemaps. You can optionally create a [sitemap index](/search/docs/crawling-indexing/sitemaps/large-sitemaps) file and submit that single index file to Google. You can submit multiple sitemaps and sitemap index files to Google. This may be useful if you want to track the search performance of each individual sitemap in Search Console.
 
 **Sitemap file encoding and location:** The sitemap file must be UTF-8 encoded. You can host your sitemaps anywhere on your site, but unless you submit your sitemap through Search Console, a sitemap affects only descendants of the parent directory. Therefore, a sitemap posted at the site root can affect all files on the site, which is where we recommend posting your sitemaps.
 
@@ -89,7 +91,7 @@ You can find more complex examples and full documentation at [sitemaps.org](http
 
 - As with all XML files, all tag values must be [entity escaped](https://www.sitemaps.org/protocol.html#escaping).
 - Google ignores `<priority>` and `<changefreq>` values.
-- Google uses the `<lastmod>` value if it's consistently and verifiably (for example by comparing to the last modification of the page) accurate.
+- Google uses the `<lastmod>` value if it's consistently and verifiably (for example by comparing to the last modification of the page) accurate. The value must use [W3C Datetime format](https://www.w3.org/TR/NOTE-datetime), as specified by the [Sitemaps protocol](https://www.sitemaps.org/protocol.html#lastmoddef). You can omit the time portion (for example, `2026-02-21`, which defaults to midnight UTC), but if you include a time, you must also specify a time zone offset (for example, `2026-02-21T18:00:15+00:00`) or the date is treated as invalid.
   The `<lastmod>` value should reflect the date and time of the last significant update to the page. For example, an update to the main content, the structured data, or links on the page is generally considered significant, however an update to the copyright date is not.
 
 ## RSS, mRSS, and Atom 1.0
@@ -130,7 +132,7 @@ If you're using a CMS such as WordPress, Wix, or Blogger, it's likely that your 
 
 ### Manually create a sitemap
 
-For sitemaps with less than a few dozen URLs, you may be able to manually create a sitemap. For this, open a text editor such as [Windows Notepad](https://www.microsoft.com/en-us/search?q=windows+notepad) or [Nano (Linux, MacOS)](https://www.nano-editor.org/), and follow a syntax described in the Sitemap Formats section. You can name the file anything you like as long as [the characters are allowed in a URL](/maps/url-encoding).
+For sitemaps with less than a few dozen URLs, you may be able to manually create a sitemap. For this, open a text editor such as [Windows Notepad](https://www.microsoft.com/en-us/search?q=windows+notepad) or [Nano (Linux, MacOS)](https://www.nano-editor.org/), and follow a syntax described in the Sitemap Formats section. You can name the file anything you like as long as [the characters are allowed in a URL](/maps/url-encoding). Avoid word processors that can convert straight quotes (`'` or `"`) into curly quotes and cause XML parsing errors; alternatively, check your word processor's documentation for turning off curly quotes.
 
 You can manually create larger sitemaps, but it's a tedious process and hard to maintain long term.
 

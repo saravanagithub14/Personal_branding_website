@@ -16,13 +16,12 @@ from urllib.parse import quote
 
 # --------------------------------------------------------------------------- paths
 
-SITE_ROOT = Path(os.environ.get("SITE_ROOT") or Path(__file__).resolve().parent.parent)
+SITE_ROOT = Path(os.environ.get("SITE_ROOT") or Path(__file__).resolve().parent.parent / "site")
 
 # Public base URL, e.g. "https://example.com". Unset until the domain is live.
 SITE_BASE_URL = (os.environ.get("SITE_BASE_URL") or "").rstrip("/")
 
 # Folders that are never part of the public site.
-_EXCLUDED_DIRS = {"mcp_server", "assets", "node_modules", ".git", ".venv", "venv", "__pycache__"}
 
 
 # --------------------------------------------------------------------------- tiny DOM
@@ -142,7 +141,7 @@ def parse_html(source: str) -> Node:
 class Page:
     slug: str          # "home", "about", "ai-trainer-in-kerala", ...
     file: str          # path relative to SITE_ROOT, posix style
-    path: str          # public URL path, e.g. "/about.html", "/ai-mentor/"
+    path: str          # public URL path, e.g. "/about.html", "/ai-mentor.html"
 
     @property
     def url(self) -> str | None:
@@ -153,32 +152,18 @@ _cache: dict[str, tuple[float, Node]] = {}
 
 
 def _file_to_path(rel: str) -> str:
-    if rel == "index.html":
-        return "/"
-    if rel.endswith("/index.html"):
-        return "/" + rel[: -len("index.html")]
-    return "/" + rel
+    return "/" if rel == "index.html" else "/" + rel
 
 
 def _slug_for(rel: str) -> str:
-    if rel == "index.html":
-        return "home"
-    if rel.endswith("/index.html"):
-        return rel.split("/")[0]
-    return rel[: -len(".html")]
+    return "home" if rel == "index.html" else rel[: -len(".html")]
 
 
 def discover_pages() -> list[Page]:
-    files: list[str] = []
-    for item in sorted(SITE_ROOT.iterdir()):
-        if item.is_file() and item.suffix == ".html":
-            files.append(item.name)
-        elif item.is_dir() and item.name not in _EXCLUDED_DIRS and not item.name.startswith("."):
-            if (item / "index.html").is_file():
-                files.append(f"{item.name}/index.html")
+    """Every page is an .html file in the site root. Home first, then alphabetical."""
+    files = [item.name for item in SITE_ROOT.glob("*.html")]
     pages = [Page(_slug_for(f), f, _file_to_path(f)) for f in files]
-    # Home first, then top-level pages, then the service landing pages
-    return sorted(pages, key=lambda p: (p.slug != "home", "/" in p.file, p.file))
+    return sorted(pages, key=lambda p: (p.slug != "home", p.file))
 
 
 def get_page(slug: str) -> Page:

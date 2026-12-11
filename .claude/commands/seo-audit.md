@@ -32,10 +32,10 @@ Hard rules for the whole command:
      saying so.
 
 2. **List what to audit.**
-   - 13 pages: `index.html`, `about.html`, `experience.html`, `skills.html`, `publications.html`,
-     `services.html`, `projects.html`, `blog.html`, `contact.html`, and `index.html` in
-     `ai-trainer-in-kerala/`, `corporate-ai-training/`, `ai-workshops/`, `ai-mentor/`.
-   - Site level: `sitemap.xml`, `robots.txt`, and `assets/js/main.js` (it builds the FAQPage JSON-LD).
+   - 13 pages, all in `site/`: `index.html`, `about.html`, `experience.html`, `skills.html`, `publications.html`,
+     `services.html`, `projects.html`, `blog.html`, `contact.html`,
+     `ai-trainer-in-kerala.html`, `corporate-ai-training.html`, `ai-workshops.html`, `ai-mentor.html`.
+   - Site level, also in `site/`: `sitemap.xml`, `robots.txt`, and `assets/js/main.js` (it builds the FAQPage JSON-LD).
    - If there are more or fewer pages than this, say so.
 
 3. **Check each page against `seo-docs/checklist.md`.** Read the real files and measure, do not
@@ -53,11 +53,11 @@ Hard rules for the whole command:
    - key information in text, not only in images
    - render-blocking scripts, oversized images
    - the generative AI search guidance
-   - leftover `TODO` or `YOUR-DOMAIN` in shipped markup
+   - leftover `TODO` in shipped markup
 
 4. **Check the site level.** `sitemap.xml` lists all 13 pages with clean canonical URLs,
-   `robots.txt` allows them and points to the sitemap. Add HTTPS and redirect notes once the domain
-   is known (open item 8). Until then these are TODO.
+   `robots.txt` allows them and points to the sitemap. Add HTTPS and redirect notes for
+   `https://www.saravanar.in`.
 
 5. **Write `seo-docs/audit-latest.md`:**
    - date, snapshot fetch date, checklist date
@@ -73,7 +73,7 @@ Hard rules for the whole command:
 ## After Saravana approves (a later turn)
 
 - Apply only the approved fixes, to every affected page. Header, footer, contact band and the
-  WhatsApp button are copied across pages, so a shared fix goes into every copy.
+  WhatsApp button live in `src/shared/`: fix them there and run `python tools/build.py`.
 - Keep CRLF line endings, no em dashes in copy, one H1 per page. CLAUDE.md facts, copy, keyword map
   and design brief win over generic doc advice.
 - Run `mcp_server/.venv/Scripts/python -m pytest mcp_server/tests -q`.

@@ -1,0 +1,16 @@
+/* Breadcrumbs */
+.breadcrumb ol {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 0 1.4rem;
+  padding: 0;
+  font-size: 0.98rem;
+}
+.breadcrumb li + li::before {
+  content: "/";
+  margin: 0 10px;
+  color: var(--line-strong);
+}
+.breadcrumb a { color: var(--text); }
+.breadcrumb [aria-current="page"] { color: var(--band); }

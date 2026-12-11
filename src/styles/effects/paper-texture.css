@@ -1,0 +1,26 @@
+/* ---------- Background texture ----------
+   A fine paper grain: an SVG noise tile, inlined so there's no extra request.
+   Ink-brown specks on paper, paper specks on the dark bands. Cards keep
+   their solid fill, so they read as paper laid on paper. */
+
+:root {
+  /* Only the top of the noise range shows (alpha = 4a - 2.6), so the grain is fine
+     speckle that shifts the paper by about 1 shade on average. */
+  --grain-on-light: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.18 0 0 0 0 0.133 0 0 0 0 0.063 0 0 0 4 -2.6'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='0.5'/%3E%3C/svg%3E");
+  --grain-on-dark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 0.988 0 0 0 0 0.941 0 0 0 4 -2.6'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='0.35'/%3E%3C/svg%3E");
+}
+
+body {
+  background-color: var(--washi);
+  background-image: var(--grain-on-light);
+  background-size: 240px 240px;
+}
+
+.section--dark,
+.trust,
+.cta,
+.site-footer,
+.feature-card {
+  background-image: var(--grain-on-dark);
+  background-size: 240px 240px;
+}

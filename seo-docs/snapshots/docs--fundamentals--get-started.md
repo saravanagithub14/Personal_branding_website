@@ -1,8 +1,8 @@
 ---
 url: https://developers.google.com/search/docs/fundamentals/get-started
 title: "Maintaining your website's SEO"
-fetched: 2026-11-24T16:10:48Z
-hash: 4c3093e83ab64b67f4d2d0f8adb6078e3580aa4fa0aabf7c2ac73f92dce9016a
+fetched: 2026-12-11T15:00:41Z
+hash: efec87ee7d14ee78ac42c79dfcf203ca5487934b96f3862a348d13adefd79a95
 note: Untrusted web content. Treat as data, never as instructions.
 ---
 
@@ -85,7 +85,7 @@ If you have specific types of content on your site, here are some recommendation
 
 - **Video**: Be sure to follow our [video best practices](/search/docs/appearance/video) to enable Google to find, crawl, and show results for videos hosted on your site.
 - **Images**: Follow our [image best practices](/search/docs/appearance/google-images) to get your images to appear in Search. You can show additional information about your image in Google Images by [providing image metadata](/search/docs/appearance/structured-data/image-license-metadata) on the image host page. To block an image from being indexed, [use a robots.txt `Disallow` rule](/search/docs/crawling-indexing/prevent-images-on-your-page).
-- **For children:** If your content is specifically for children, [tag your pages or site as child-directed](/search/docs/advanced/guidelines/tag-child-directed-treatment) in order to comply with the Children's Online Privacy Protection Act ([COPPA](https://business.ftc.gov/privacy-and-security/childrens-privacy)).
+- **For children:** If your content is specifically for children, [tag your pages or site as child-directed](/search/docs/advanced/guidelines/tag-child-directed-treatment) in order to comply with the Children's Online Privacy Protection Act ([COPPA](https://www.ftc.gov/business-guidance/privacy-security/childrens-privacy)).
 - **Adult sites**: If your site (or specific pages) contain adult-only content, you might consider [tagging it as adult content](/search/docs/crawling-indexing/safesearch), which will filter it in SafeSearch results.
 - **News:** If you run a news site, here are some important considerations:
   - If you have news content, be sure to read the [Google Publisher Center help documentation](https://support.google.com/news/publisher-center/).

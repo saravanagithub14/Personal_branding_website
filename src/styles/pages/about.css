@@ -1,0 +1,217 @@
+/* ---------- Career timeline (About page) ----------
+   Gantt rows: label column | track. Bars are placed with --s / --e (percent of the
+   track). Colours validated with the dataviz validator against #FFFCF0: band brown
+   #8A4B0F vs crane orange #E88A00, CVD separation 22.9, normal vision 24.4. Research bars also carry a 45deg hatch,
+   and every row is labelled, so identity never rests on colour alone. */
+
+.gantt {
+  --label-w: 300px;
+  --gap: 24px;
+  --years: 11;                       /* 2017 to 2027 */
+  --series-ai: #8A4B0F;
+  --series-research: #E88A00;
+  --hatch: repeating-linear-gradient(45deg, rgba(255, 252, 240, 0.45) 0 2px, transparent 2px 6px);
+  max-width: 1120px;
+  margin: 0;                         /* figure has a default indent */
+}
+.gantt-legend {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 0 0 18px;
+  padding: 0;
+  font-size: 0.98rem;
+}
+.gantt-legend li { display: inline-flex; align-items: center; gap: 8px; }
+.gantt-swatch {
+  width: 26px;
+  height: 12px;
+  border-radius: 4px;
+  background: var(--series-ai);
+}
+.gantt-swatch--research { background: var(--hatch), var(--series-research); }
+
+.gantt-rows { list-style: none; margin: 0; padding: 0; }
+.gantt-row,
+.gantt-axis,
+.gantt-head {
+  display: grid;
+  grid-template-columns: var(--label-w) minmax(0, 1fr);
+  column-gap: var(--gap);
+}
+.gantt-row { position: relative; }
+.gantt-label { padding: 8px 0; line-height: 1.3; }
+.gantt-label strong {
+  display: block;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--band);
+}
+.gantt-label span { display: block; font-size: 0.9rem; font-style: italic; }
+.gantt-label .gantt-when {
+  font-style: normal;
+  font-variant: small-caps;
+  letter-spacing: 0.06em;
+  color: var(--band);
+}
+
+/* Track: recessive year lines + the "now" line, then the bar */
+.gantt-track {
+  position: relative;
+  min-height: 34px;
+  background-image: repeating-linear-gradient(90deg, var(--line) 0 1px, transparent 1px calc(100% / var(--years)));
+  border-right: 1px solid var(--line);
+  outline-offset: 2px;
+}
+.gantt-track::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--now);
+  border-left: 2px dashed rgba(46, 34, 16, 0.45);
+}
+.gantt-bar {
+  position: absolute;
+  top: 50%;
+  left: var(--s);
+  width: max(6px, calc(var(--e) - var(--s)));
+  height: 14px;
+  transform: translateY(-50%);
+  border-radius: 4px;
+  background: var(--series-ai);
+  box-shadow: 0 0 0 2px var(--washi);   /* 2px surface ring where it meets the now line */
+  transition: height 0.15s ease;
+}
+.gantt-bar--research { background: var(--hatch), var(--series-research); }
+.gantt-bar--ongoing { border-radius: 4px 0 0 4px; }
+.gantt-bar--ongoing::after {             /* open end: the role is still running */
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: -10px;
+  width: 10px;
+  background: linear-gradient(90deg, var(--series-ai), transparent);
+}
+.gantt-row:hover .gantt-bar,
+.gantt-track:focus-visible .gantt-bar { height: 18px; }
+
+/* Tooltip: the whole row is the hit target */
+.gantt-tip {
+  position: absolute;
+  z-index: 5;
+  bottom: calc(50% + 14px);
+  left: clamp(0px, var(--s), calc(100% - 220px));
+  width: max-content;
+  max-width: 240px;
+  padding: 8px 12px;
+  background: var(--band);
+  color: var(--washi);
+  border-radius: var(--radius);
+  font-size: 0.92rem;
+  line-height: 1.35;
+  box-shadow: 0 10px 24px -12px rgba(46, 34, 16, 0.7);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(4px);
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+  pointer-events: none;
+}
+.gantt-tip strong { display: block; font-weight: 700; }
+.gantt-row:hover .gantt-tip,
+.gantt-track:focus-visible .gantt-tip { opacity: 1; visibility: visible; transform: none; }
+
+/* "Now" label above the first row, and the year axis below the last */
+.gantt-head .gantt-scale,
+.gantt-axis .gantt-scale { position: relative; height: 22px; }
+.gantt-now-label {
+  position: absolute;
+  left: var(--now);
+  bottom: 2px;
+  transform: translateX(-50%);
+  font-variant: small-caps;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--band);
+}
+.gantt-axis .gantt-scale { border-top: 1px solid var(--line-strong); }
+.gantt-year {
+  position: absolute;
+  top: 4px;
+  transform: translateX(-50%);
+  font-size: 0.85rem;
+  color: var(--text);
+}
+.gantt-year:first-child { transform: none; }
+
+.gantt-list { margin-top: 20px; }
+.gantt-list summary {
+  cursor: pointer;
+  color: var(--band);
+  font-weight: 700;
+  width: max-content;
+}
+.gantt-list table {
+  width: 100%;
+  margin-top: 12px;
+  border-collapse: collapse;
+  font-size: 0.98rem;
+}
+.gantt-list th,
+.gantt-list td {
+  text-align: left;
+  padding: 8px 12px 8px 0;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.gantt-list th { font-variant: small-caps; letter-spacing: 0.08em; color: var(--band); }
+
+@media (max-width: 759px) {
+  .gantt { --label-w: 0px; --gap: 0px; }
+  .gantt-row { grid-template-columns: 1fr; }
+  .gantt-label { padding: 12px 0 2px; }
+  .gantt-track { min-height: 26px; }
+  .gantt-year:nth-child(even) { visibility: hidden; }
+  .gantt-tip { display: none; }   /* dates are already in the label on small screens */
+  .gantt-list table { font-size: 0.92rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gantt-bar, .gantt-tip { transition: none; }
+}
+
+/* ---------- "On this page" links ---------- */
+
+.about-nav { border-bottom: 1px solid var(--line); }
+.about-nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 24px;
+  margin: 0;
+  padding: 12px 0;
+}
+.about-nav a { display: inline-block; padding: 6px 0; font-size: 0.95rem; }
+
+.about-more { margin-top: 8px; }
+
+/* ---------- Why Orizuru ---------- */
+
+.about-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: clamp(24px, 4vw, 44px);
+  background: var(--washi-deep);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--seal);
+  border-radius: var(--radius);
+}
+.about-note > div { max-width: 720px; }
+@media (max-width: 539px) {
+  .about-note { flex-direction: column; gap: 16px; }
+}

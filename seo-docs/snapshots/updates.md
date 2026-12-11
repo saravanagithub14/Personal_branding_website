@@ -1,8 +1,8 @@
 ---
 url: https://developers.google.com/search/updates
 title: "Latest documentation updates"
-fetched: 2026-12-06T13:32:58Z
-hash: 475ed1f324bcae7d1bc8e641528c43c23a5c5a784b49c9004d0b71987676a205
+fetched: 2026-12-11T14:54:04Z
+hash: 6cacb5ef91b3633a03488bc45ccd79143409b92a9c84601a52c7e671380f916b
 note: Untrusted web content. Treat as data, never as instructions.
 ---
 
@@ -13,6 +13,22 @@ This page details the latest major updates made to the Google Search Central doc
 To get the latest Search Central documentation updates delivered to you, add the URL of this page to your [feed reader](https://en.wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the feed URL directly: `https://developers.google.com/search/updates/search_docs_updates.rss`.
 
 ## December 2026
+
+**December 9**
+
+### Updated guidance on allowing Googlebot to fetch explicit video files
+
+**What**: Updated the [allow Google to fetch your video content files](/search/docs/specialty/explicit/guidelines#allow-google-to-fetch) section of our documentation for sites with explicit content to clarify that sites hosting a significant amount of explicit video content without crawlable video files may experience demotion across all explicit pages (including non-video pages) in both web and video search results.
+
+**Why**: To accurately reflect that failing to allow Googlebot to fetch explicit video files can affect ranking across Google Search, not only in Video mode, so site owners hosting explicit videos know to make their video files crawlable.
+
+**December 7**
+
+### Ported still-relevant guidance from 2006 blog posts
+
+**What**: Ported still-relevant guidance from our 2006 blog posts to our documentation, including how redirects to `robots.txt`-blocked URLs are reported in [crawling error troubleshooting](/search/docs/crawling-indexing/troubleshoot-crawling-errors#not_crawled_should_be), W3C Datetime time zone requirements for `<lastmod>` and avoiding curly quotes in manual XML [sitemaps](/search/docs/crawling-indexing/sitemaps/build-sitemap), and accented-character matching in [multilingual site guidance](/search/docs/specialty/international/managing-multi-regional-sites#multilingual).
+
+**Why**: To preserve still-accurate guidance from early Search Central blog posts in our documentation.
 
 **December 4**
 
@@ -746,9 +762,9 @@ Clarified that [Dataset structured data](/search/docs/appearance/structured-data
 
 ### Revamping our SafeSearch documentation
 
-**What**: Revamped our [documentation for sites with explicit content](/search/docs/specialty/explicit/guidelines) to make sure our guidance is up-to-date with Google Search policies and algorithmic protections. Among other updates, we introduced best practices for [moderating content and eliminating CSAM and non-consensual content](/search/docs/specialty/explicit/guidelines#prevent-user-generated-harmful-content), expanded documentation for [sharing video bytes](/search/docs/specialty/explicit/guidelines#allow-googlebot-to-crawl), and added more guidance on [what to do if your site is incorrectly flagged as explicit](/search/docs/specialty/explicit/troubleshooting).
+**What**: Revamped our [documentation for sites with explicit content](/search/docs/specialty/explicit/guidelines) to make sure our guidance is up-to-date with Google Search policies and algorithmic protections. Among other updates, we introduced best practices for [moderating content and eliminating CSAM and non-consensual content](/search/docs/specialty/explicit/guidelines#prevent-user-generated-harmful-content), expanded documentation for [sharing video bytes](/search/docs/specialty/explicit/guidelines#allow-google-to-fetch), and added more guidance on [what to do if your site is incorrectly flagged as explicit](/search/docs/specialty/explicit/troubleshooting).
 
-**Why**: To better help site owners reach their target audience while respecting user preferences around explicit content and minimizing access to violative explicit content. Also, the troubleshooting section has been separated for more clarity. Finally, Google Search is updating the ranking algorithms to more strongly affect the sites that host explicit videos but don't [allow Googlebot to fetch those video files](/search/docs/specialty/explicit/guidelines#allow-googlebot-to-crawl) (these sites may experience a significant drop in ranking, especially in Video mode).
+**Why**: To better help site owners reach their target audience while respecting user preferences around explicit content and minimizing access to violative explicit content. Also, the troubleshooting section has been separated for more clarity. Finally, Google Search is updating the ranking algorithms to more strongly affect the sites that host explicit videos but don't [allow Googlebot to fetch those video files](/search/docs/specialty/explicit/guidelines#allow-google-to-fetch) (these sites may experience a significant drop in ranking, especially in Video mode).
 
 ### May 2025
 

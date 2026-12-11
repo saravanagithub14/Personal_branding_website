@@ -28,12 +28,12 @@ def test_pages_are_discovered():
 def test_page_paths():
     assert site.get_page("home").path == "/"
     assert site.get_page("about").path == "/about.html"
-    assert site.get_page("ai-mentor").path == "/ai-mentor/"
+    assert site.get_page("ai-mentor").path == "/ai-mentor.html"
 
 
 def test_page_text_skips_image_placeholders_and_scripts():
     text = site.main_node(site.get_page("about")).text()
-    assert "A Researcher Who Taught Himself AI" in text
+    assert "the Researcher Who Taught Himself AI" in text
     assert "Photo:" not in text
     assert "classList" not in text
 
@@ -83,7 +83,7 @@ def test_publications():
 def test_services_projects_faq():
     services = site.services()
     assert len(services) == 6
-    assert services[0]["details_page"] == "/corporate-ai-training/"
+    assert services[0]["details_page"] == "/corporate-ai-training.html"
     assert len(site.projects()) == 6
     faq = site.faq()
     assert len(faq) == 9

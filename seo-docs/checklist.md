@@ -1,6 +1,7 @@
 # SEO audit checklist
 
 Written 2026-11-24 from the snapshots in `seo-docs/snapshots/` (first crawl, 172 pages). Used by `/seo-audit`.
+Updated 2026-12-11 after reviewing 23 changed, 8 added and 9 removed doc pages.
 
 - Every rule cites the Google doc page it comes from. No doc URL, no rule.
 - Severity: **high** means the docs describe it as blocking indexing or a feature, or as a policy problem, or it
@@ -35,14 +36,15 @@ Search works, Do you need an SEO?
 | START-02 | Little duplicate content: the same information should not be repeated across pages without a reason. | medium | https://developers.google.com/search/docs/fundamentals/seo-starter-guide |
 | START-03 | Headings: one H1 and a logical order. The docs say order does not matter to Search, it helps screen readers. [CLAUDE.md: one H1 is a site rule] | low | https://developers.google.com/search/docs/fundamentals/seo-starter-guide |
 | START-04 | CSS and JavaScript that the page needs are not blocked from Google. | medium | https://developers.google.com/search/docs/fundamentals/seo-starter-guide |
-| GEN-01 | Eligible for AI features: the page can be indexed and shown with a snippet (no `nosnippet`, `max-snippet:0`, `noindex`). | high | https://developers.google.com/search/docs/appearance/ai-features |
+| GEN-01 | Eligible for AI features: the page can be indexed and shown with a snippet (no `nosnippet`, `max-snippet:0`, `noindex`). | high | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide |
 | GEN-02 | The site is included in Search generative AI features in Search Console settings. [after launch] | medium | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide |
-| GEN-03 | Important content is in text, not only in images. | high | https://developers.google.com/search/docs/appearance/ai-features |
+| GEN-03 | Important content is in text, not only in images. | high | https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality |
 | GEN-04 | Content is unique and first-hand, not commodity content that repeats what is already available. | medium | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide |
 | GEN-05 | Text is supported by relevant, high-quality images or video where it makes sense. | medium | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide |
 | GEN-06 | No effort spent on llms.txt, chunking or special AI markup for Google: not needed and not used. Informational. | low | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide |
 | GEN-07 | Any generative AI control (`Google-Extended`, `GoogleOther`, snippet limits) is a deliberate choice, not an accident. | medium | https://developers.google.com/search/docs/fundamentals/gen-ai-controls |
 | GEN-08 | AI-assisted copy is accurate and adds value. [CLAUDE.md: copy written by Claude uses only confirmed facts] | medium | https://developers.google.com/search/docs/fundamentals/using-gen-ai-content |
+| GEN-09 | Readers can see who is behind the content (an About or author page), and important facts are current. | medium | https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality |
 | HOW-01 | Every page can be discovered by links from other pages or the sitemap, then crawled and rendered. | high | https://developers.google.com/search/docs/fundamentals/how-search-works |
 | SEOPRO-01 | Advice from SEO vendors or tools is checked against this documentation before it is applied. Informational. | low | https://developers.google.com/search/docs/fundamentals/do-i-need-seo |
 
@@ -54,7 +56,7 @@ Covers: Sitemaps, robots.txt, Meta tags, Crawler management, Removals, Canonical
 | --- | --- | --- | --- |
 | SITEMAP-01 | `sitemap.xml` is UTF-8, valid XML, at the site root, and lists all 13 pages. | medium | https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap |
 | SITEMAP-02 | Sitemap URLs are absolute, use the live domain and equal the canonical URLs. | high | https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap |
-| SITEMAP-03 | `<lastmod>` matches the last significant change to each page. | low | https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap |
+| SITEMAP-03 | `<lastmod>` matches the last significant change to each page, in W3C date format (a date alone is fine). | low | https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap |
 | SITEMAP-04 | The sitemap is submitted in Search Console or named in robots.txt. [after launch] | low | https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap |
 | ROBOTS-01 | `robots.txt` does not block any page, or any CSS, JS or image the pages need. | high | https://developers.google.com/search/docs/crawling-indexing/robots/intro |
 | ROBOTS-02 | `robots.txt` has a `Sitemap:` line with the full live URL. | medium | https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap |
@@ -99,8 +101,8 @@ Covers: Visual Elements gallery, Title links, Snippets, Images, Videos, Structur
 | SNIP-02 | Descriptions summarise the page in sentences, not keyword lists. There is no length limit in the docs, snippets are truncated. [CLAUDE.md: landing page description is fixed] | low | https://developers.google.com/search/docs/appearance/snippet |
 | SNIP-03 | No accidental opt-out from featured snippets (`nosnippet`, very low `max-snippet`). | medium | https://developers.google.com/search/docs/appearance/featured-snippets |
 | VIS-01 | Attribution elements are provided: favicon, site name, breadcrumb. | low | https://developers.google.com/search/docs/appearance/visual-elements-gallery |
-| SITENAME-01 | The homepage has `WebSite` structured data with `name` and `url`, matching `og:site_name`. | medium | https://developers.google.com/search/docs/appearance/site-names |
-| FAV-01 | The homepage links a favicon with `rel="icon"` (or an apple-touch-icon), crawlable at a stable URL. | medium | https://developers.google.com/search/docs/appearance/favicon-in-search |
+| SITENAME-01 | The homepage has `WebSite` structured data with `name` and `url`, matching `og:site_name`, at the root of its own domain or subdomain. A site in a subdirectory cannot have its own site name. | medium | https://developers.google.com/search/docs/appearance/site-names |
+| FAV-01 | The homepage links a favicon with `rel="icon"` (or an apple-touch-icon), crawlable at a stable URL. Google supports one favicon per hostname, so a site in a subdirectory cannot have its own. | medium | https://developers.google.com/search/docs/appearance/favicon-in-search |
 | FAV-02 | The favicon is square, larger than 48x48px, in BMP, GIF, ICO, PNG, JPEG, PPM or TIFF. SVG is not in the supported list. | medium | https://developers.google.com/search/docs/appearance/favicon-in-search |
 | IMG-01 | Images that matter use `<img src>`, and the file exists and loads. | high | https://developers.google.com/search/docs/appearance/google-images |
 | IMG-02 | Alt text is descriptive and not stuffed. [CLAUDE.md: publication covers are decorative with `alt=""`] | medium | https://developers.google.com/search/docs/appearance/google-images |

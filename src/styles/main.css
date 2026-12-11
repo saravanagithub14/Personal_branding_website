@@ -1,0 +1,46 @@
+/* The list of stylesheets, in order. tools/build.py joins them into assets/css/styles.css.
+   A new file must be added here. When two rules clash, the later file wins. */
+
+/* Base: used by everything */
+@import "base/colours-and-sizes.css";               /* Orizuru colours, fonts and spacing. Change a colour here, it changes everywhere. */
+@import "base/text-and-links.css";                  /* page background, headings, paragraphs, links */
+
+/* Layout: the frame around every page */
+@import "layout/header.css";                        /* logo seal, menu, Services dropdown */
+@import "layout/sections.css";                      /* section spacing, dark bands, two-column rows */
+@import "layout/contact-band.css";                  /* "Let's plan your AI training" band */
+@import "layout/footer.css";
+@import "layout/whatsapp-button.css";               /* floating button */
+
+/* Components: pieces used on several pages */
+@import "components/icons.css";
+@import "components/buttons.css";
+@import "components/hero.css";                      /* top of the inner pages */
+@import "components/trust-strip.css";               /* the one-line strip under a hero */
+@import "components/cards.css";                     /* service and project cards */
+@import "components/info-cards.css";                /* plain cards: icon, heading, a few lines */
+@import "components/quick-facts.css";               /* two-column list of facts */
+@import "components/lists.css";                     /* numbered points, tick lists */
+@import "components/tags.css";
+@import "components/breadcrumbs.css";
+@import "components/faq.css";
+@import "components/photos.css";                    /* photo placeholders, galleries */
+@import "components/who-and-where.css";             /* who it's for, cities */
+@import "components/qualifications.css";            /* degrees, publications and languages cards */
+
+/* Pages: styles for one page only */
+@import "pages/home.css";
+@import "pages/about.css";
+@import "pages/experience.css";
+@import "pages/skills.css";
+@import "pages/publications.css";
+@import "pages/services.css";
+@import "pages/ai-trainer-in-kerala.css";
+@import "pages/ai-workshops.css";
+@import "pages/blog.css";
+@import "pages/contact.css";
+
+/* Effects: these adjust the styles above, so they come last */
+@import "effects/paper-texture.css";
+@import "effects/reveal-on-scroll.css";
+@import "effects/print.css";

@@ -1,0 +1,49 @@
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 12px 24px;
+  border: 1.5px solid var(--band);
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+
+.btn--primary { background: var(--band); color: var(--washi); }
+.btn--primary:hover { background: var(--band-deep); border-color: var(--band-deep); }
+
+.btn--ghost { background: transparent; color: var(--band); }
+.btn--ghost:hover { background: var(--band-wash); }
+
+.btn--light { background: var(--washi); color: var(--band); border-color: var(--washi); }
+.cta .btn--light { background: var(--sun); color: var(--sumi); border-color: var(--sun); }
+.cta .btn--light:hover { background: var(--washi); border-color: var(--washi); }
+.btn--light:hover { background: #FFFFFF; border-color: #FFFFFF; }
+
+.btn--outline-light { background: transparent; color: var(--washi); border-color: var(--line-on-dark); }
+.btn--outline-light:hover { border-color: var(--washi); background: rgba(255, 252, 240, 0.08); }
+
+.btn .ico { margin: -2px 0; }   /* 24px pixel icon inside the 50px button */
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media (max-width: 539px) {
+  .btn-row .btn { width: 100%; }
+}
