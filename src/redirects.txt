@@ -1,0 +1,27 @@
+# Old addresses that should still work, and the page each one now leads to.
+# Add a line here whenever a page is renamed. The redirects are made when the site is published.
+
+ai-mentor/              -> ai-mentor.html
+ai-trainer-in-kerala/   -> ai-trainer-in-kerala.html
+ai-workshops/           -> ai-workshops.html
+corporate-ai-training/  -> corporate-ai-training.html
+
+# Pages of the old portfolio on saravanar.in. Its contact, experience, projects,
+# publications and skills pages have the same .html names here, so those need nothing.
+bio.html                -> about.html
+blogs.html              -> blog.html
+education.html          -> experience.html
+graph.html              -> index.html
+summary.html            -> about.html
+workshops.html          -> ai-workshops.html
+contact/                -> contact.html
+education/              -> experience.html
+experience/             -> experience.html
+projects/               -> projects.html
+publications/           -> publications.html
+skills/                 -> skills.html
+bio/                    -> about.html
+blogs/                  -> blog.html
+graph/                  -> index.html
+summary/                -> about.html
+workshops/              -> ai-workshops.html

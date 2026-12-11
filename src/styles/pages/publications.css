@@ -1,0 +1,82 @@
+/* ---------- Publications page ---------- */
+
+.pubs-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 0 0 clamp(32px, 4vw, 48px);
+}
+@media (min-width: 760px) { .pubs-stats { grid-template-columns: repeat(3, 1fr); max-width: 900px; } }
+.pubs-stats > div {
+  padding: 18px 20px;
+  background: var(--washi-deep);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--band);
+  border-radius: var(--radius);
+}
+.pubs-stats dt {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: clamp(2rem, 1.6rem + 1.4vw, 2.6rem);
+  line-height: 1;
+  color: var(--band);
+}
+.pubs-stats dd {
+  margin: 6px 0 0;
+  font-variant: small-caps;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.pubs-heading { margin-bottom: 16px; }
+
+.pubs-list { display: grid; gap: 16px; }
+.pubs-card {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 24px;
+  padding: 22px;
+  background: var(--washi-deep);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--band);
+  border-radius: var(--radius);
+}
+.pubs-figure {
+  display: grid;
+  place-items: center;
+  width: 96px;
+  height: 96px;
+  background: var(--band);
+  color: var(--washi);
+  border-radius: var(--radius);
+}
+/* Journal and book covers (96px wide, natural height); the icon box matches their height */
+.pubs-figure--cover { display: block; height: auto; background: none; }
+.pubs-figure--cover img {
+  display: block;
+  width: 96px;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 10px 20px -12px rgba(46, 34, 16, 0.6);
+}
+.pubs-figure:not(.pubs-figure--cover) { height: 128px; }
+
+.pubs-body .pub-type { margin: 0 0 4px; }
+.pubs-title { margin: 0 0 6px; font-size: clamp(1.2rem, 1.08rem + 0.5vw, 1.45rem); }
+.pubs-title a { text-decoration: none; }
+.pubs-title a:hover { text-decoration: underline; }
+.pubs-meta { margin: 0 0 8px; font-size: 1rem; }
+.pubs-summary { margin: 0 0 12px; font-size: 1.02rem; }
+.pubs-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 14px 0 0; }
+.pubs-links a { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
+@media (max-width: 559px) {
+  .pubs-card { grid-template-columns: 1fr; gap: 14px; }
+  .pubs-figure:not(.pubs-figure--cover) { width: 72px; height: 96px; }
+  .pubs-figure--cover, .pubs-figure--cover img { width: 72px; }
+}
+
+.pubs-authors { margin: 0 0 4px; font-size: 0.98rem; font-style: italic; }
+.pubs-authors strong { font-weight: 700; color: var(--band); }   /* Saravana's name in each author list */
+.pubs-links .pubs-doi { font-weight: 400; font-size: 0.95rem; }

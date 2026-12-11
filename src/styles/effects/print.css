@@ -1,0 +1,8 @@
+/* ---------- Print ---------- */
+
+@media print {
+  .site-header, .nav-toggle, .cta .btn-row, .hero .btn-row { display: none; }
+  .section--dark, .trust, .cta, .site-footer { background: none; color: #000; }
+  .section--dark h2, .section--dark h3, .cta h2 { color: #000; }
+  .seal { border: 1px solid #000; }
+}

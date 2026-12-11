@@ -1,0 +1,43 @@
+/* ==========================================================================
+   Saravana Perumal R, AI trainer site
+   Brand:   Orizuru (折り鶴), the paper crane
+   Palette: washi paper, ink brown, band brown, amber and crane oranges
+   Type:    Hina Mincho (headings, 400 only), Noto Sans JP (body, buttons, nav)
+   ========================================================================== */
+
+:root {
+  --washi: #FFFCF0;                    /* paper: page background, text on dark */
+  --text: #3C2E18;                     /* body text */
+  --sumi: #2E2210;                     /* ink brown: headings, contact band */
+  --band: #8A4B0F;                     /* band brown: buttons, links, dark bands */
+  --band-deep: #6B3A0B;                /* hover on band brown */
+  --amber: #B35A00;                    /* accent lines and borders (4.67:1 on paper, so no small text) */
+  --surface: #FFEE9E;                  /* warm yellow surface */
+  --sun: #FFC82E;                      /* sun highlight, button on the ink band */
+  --seal: #A33D16;                     /* red-brown hanko seal (paper text 6.3:1) */
+  --crane: #FF9F1C;                    /* crane orange: hand-drawn marks */
+  --footer: #3F4650;                   /* slate footer (D26 spec) */
+
+  /* Tints derived from the brand colours */
+  --washi-deep: #FFF3CC;               /* card wells on paper */
+  --line: rgba(46, 34, 16, 0.16);      /* hairlines on paper */
+  --line-strong: rgba(46, 34, 16, 0.3);
+  --line-on-dark: rgba(255, 252, 240, 0.24);
+  --washi-muted: #FFF3CC;              /* paragraph text on dark bands */
+  --band-wash: rgba(138, 75, 15, 0.07);
+  --crease: rgba(46, 34, 16, 0.06);    /* paper-fold crease lines */
+
+  --font-head: "Hina Mincho", "Yu Mincho", "Hiragino Mincho ProN", Georgia, serif;
+  --font-body: "Noto Sans JP", "Segoe UI", system-ui, sans-serif;
+
+  --container: 1240px;
+  --space-section: clamp(48px, 7vw, 96px);   /* vertical space around each section */
+  --space-tight: clamp(32px, 4.5vw, 56px);
+  --gutter: 16px;
+  --radius: 2px;
+  --header-h: 68px;
+}
+
+@media (min-width: 640px) {
+  :root { --gutter: 24px; }
+}

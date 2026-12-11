@@ -1,0 +1,11 @@
+/* ---------- Quick facts ---------- */
+
+.facts { display: grid; gap: 0 56px; margin: 0; border-top: 1px solid var(--line-strong); }
+.facts > div { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.facts dt { font-size: 0.95rem; font-weight: 700; color: var(--band); }
+.facts dd { margin: 0; }
+@media (min-width: 760px) {
+  .facts { grid-template-columns: 1fr 1fr; }
+}
+
+.facts--single { grid-template-columns: 1fr; }   /* one column, for narrow spaces */

@@ -1,0 +1,27 @@
+/* ---------- Sections ---------- */
+
+.section { padding: var(--space-section) 0; }
+.section--tight { padding: var(--space-tight) 0; }
+
+.section--dark {
+  background: var(--band);             /* dark bands are band brown; slate is kept for the footer */
+  color: var(--washi);
+}
+.section--dark h2,
+.section--dark h3 { color: var(--washi); }
+.section--dark a { color: var(--washi); }
+.section--dark .eyebrow { color: var(--washi-muted); }
+
+.section-head { max-width: 760px; margin-bottom: clamp(24px, 3.5vw, 40px); }
+.section-head p { font-size: 1.1rem; }
+
+/* Two column split */
+.split {
+  display: grid;
+  gap: 40px;
+  align-items: center;
+}
+@media (min-width: 900px) {
+  .split { grid-template-columns: 1fr 1fr; gap: 72px; }
+  .split--media-left > :first-child { order: 2; }
+}

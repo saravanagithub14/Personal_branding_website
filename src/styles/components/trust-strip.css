@@ -1,0 +1,44 @@
+/* Trust line */
+.trust {
+  background: var(--band);
+  color: var(--washi);
+  padding: 22px 0;
+}
+.trust ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 0;
+  font-size: 1.02rem;
+}
+.trust li { position: relative; }
+
+/* Mobile: stacked list with small round bullets */
+@media (max-width: 719px) {
+  .trust ul { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .trust li { padding-left: 18px; }
+  .trust li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.72em;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--washi-muted);
+  }
+}
+
+/* Wider screens: one line, separated by middle dots */
+@media (min-width: 720px) {
+  .trust li { display: inline-flex; align-items: center; }
+  .trust li + li::before {
+    content: "\00B7";
+    margin: 0 14px;
+    color: var(--washi-muted);
+    font-weight: 700;
+  }
+}

@@ -1,0 +1,76 @@
+/* ---------- Contact ---------- */
+
+.contact-grid {
+  display: grid;
+  gap: 48px;
+}
+@media (min-width: 960px) {
+  .contact-grid { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 64px; }
+}
+
+.form-card {
+  background: var(--washi-deep);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--band);
+  border-radius: var(--radius);
+  padding: clamp(24px, 4vw, 40px);
+}
+.form { display: grid; gap: 18px; }
+.field { display: grid; gap: 6px; }
+.field label { font-weight: 700; color: var(--band); }
+.field .optional { font-weight: 400; color: var(--text); font-size: 0.95rem; }
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 14px;
+  font-family: var(--font-body);
+  font-size: 17px;
+  color: var(--text);
+  background: #FFFDF8;
+  border: 1.5px solid var(--line-strong);
+  border-radius: var(--radius);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.field textarea { min-height: 140px; resize: vertical; line-height: 1.5; }
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--band);
+  box-shadow: 0 0 0 3px rgba(46, 34, 16, 0.15);
+}
+.field-row { display: grid; gap: 18px; }
+@media (min-width: 640px) { .field-row { grid-template-columns: 1fr 1fr; } }
+.form-note { font-size: 0.95rem; margin: 0; }
+
+.contact-list {
+  list-style: none;
+  margin: 0 0 32px;
+  padding: 0;
+  border-top: 1px solid var(--line-strong);
+}
+.contact-list li {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line-strong);
+}
+.contact-list .contact-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-variant: small-caps;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: var(--band);
+}
+.contact-list a {
+  font-size: 1.15rem;
+  overflow-wrap: anywhere;
+}
+
+.cities--light li {
+  color: var(--text);
+  border-color: var(--line-strong);
+}
