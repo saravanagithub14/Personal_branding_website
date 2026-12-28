@@ -1,0 +1,8 @@
+/* ---------- Pixel icons (tools/icons.py) ----------
+   Pixelarticons, MIT. Inline SVG on a 24x24 grid, coloured by currentColor.
+   Shown at 24px or 48px only, so the pixels stay crisp. */
+
+.ico { display: block; width: 1em; height: 1em; flex-shrink: 0; }
+svg.ico { font-size: 24px; }
+svg.ico.ico-48 { font-size: 48px; }
+.with-ico { display: inline-flex; align-items: center; gap: 8px; }

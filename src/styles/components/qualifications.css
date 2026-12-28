@@ -1,0 +1,202 @@
+/* ---------- Education and qualifications (About page, dark band) ---------- */
+
+.edu-grid {
+  display: grid;
+  gap: 48px;
+}
+@media (min-width: 960px) {
+  .edu-grid { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 72px; }
+}
+
+.edu-label {
+  font-variant: small-caps;
+  letter-spacing: 0.14em;
+  font-weight: 700;
+  color: var(--washi);
+  margin: 0 0 26px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line-on-dark);
+}
+
+/* Degrees: a connected path */
+.degree-path { list-style: none; margin: 0; padding: 0; }
+.degree {
+  position: relative;
+  padding: 0 0 34px 68px;
+}
+.degree:last-child { padding-bottom: 0; }
+.degree::before {                       /* connector to the next step */
+  content: "";
+  position: absolute;
+  left: 23px;
+  top: 50px;
+  bottom: 4px;
+  width: 2px;
+  background: var(--line-on-dark);
+}
+.degree:last-child::before { display: none; }
+.degree-icon {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--washi);
+  color: var(--band);
+}
+.degree-years {
+  display: block;
+  font-variant: small-caps;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--washi-muted);
+  padding-top: 2px;
+}
+.degree h3 {
+  margin: 4px 0 2px;
+  font-size: clamp(1.25rem, 1.12rem + 0.5vw, 1.5rem);
+}
+.degree-inst { margin: 0; font-style: italic; color: var(--washi-muted); }
+.degree-tag {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 2px 12px;
+  border: 1px solid var(--line-on-dark);
+  border-radius: 999px;
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  font-size: 0.9rem;
+  color: var(--washi);
+}
+
+.degree-tag--data {                     /* the switch: filled, so it stands out */
+  background: var(--washi);
+  border-color: var(--washi);
+  color: var(--band);
+  font-weight: 700;
+}
+
+/* The research years between the degrees: dashed and quieter */
+.degree--gap::before {
+  background: none;
+  border-left: 2px dashed var(--line-on-dark);
+  width: 0;
+}
+.degree--gap .degree-icon {
+  background: transparent;
+  color: var(--washi);
+  border: 1.5px dashed rgba(255, 252, 240, 0.5);
+}
+.degree-note { margin: 4px 0 0; color: var(--washi-muted); font-size: 1.02rem; }
+.degree-note a { color: var(--washi); font-weight: 700; white-space: nowrap; }
+
+/* Qualifications: three cards */
+.qual-stack { display: grid; gap: 16px; }
+.qual-card {
+  background: rgba(255, 252, 240, 0.05);
+  border: 1px solid var(--line-on-dark);
+  border-radius: var(--radius);
+  padding: 20px 22px 22px;
+}
+.qual-card p { color: var(--washi-muted); font-size: 1.02rem; margin: 0; }
+.qual-card p + p { margin-top: 0.6em; }
+.qual-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.qual-head h3 { margin: 0; font-size: 1.3rem; }
+.qual-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--washi);
+  color: var(--band);
+  flex: none;
+}
+.qual-stats {
+  display: flex;
+  gap: 28px;
+  margin: 4px 0 12px;
+}
+.qual-stats dt {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 2.2rem;
+  line-height: 1;
+  color: var(--washi);
+}
+.qual-stats dd { margin: 4px 0 0; color: var(--washi-muted); font-size: 0.95rem; }
+.qual-langs { margin: 4px 0 0; }
+
+.qual-head h4 {
+  margin: 0;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 1.3rem;
+  line-height: 1.2;
+}
+.edu-more { margin: 28px 0 0 68px; }
+.edu-more a { display: inline-flex; align-items: center; gap: 6px; color: var(--washi); font-weight: 700; }
+
+/* Experience page: "How it shapes my teaching" points above the degrees */
+.edu-why { margin-bottom: 40px; max-width: 1040px; }
+.edu-why .timeline-group-title { padding-left: 0; }
+.points h4 {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 1.2rem;
+  line-height: 1.25;
+  color: var(--band);
+  margin: 0 0 0.45em;
+}
+.qual-card .pub-note { margin-top: 12px; font-size: 0.95rem; }
+
+/* Experience page: degrees reuse the timeline; qualifications sit in a light card grid */
+.edu-quals { margin-top: 40px; max-width: 1040px; }
+.edu-quals .timeline-group-title { padding-left: 0; }
+.qual-grid { display: grid; gap: 20px; }
+@media (min-width: 900px) {
+  .qual-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.qual-grid .qual-card {
+  background: var(--washi-deep);
+  border-color: var(--line);
+  border-top: 3px solid var(--band);
+}
+.qual-grid .qual-card p { color: var(--text); }
+.qual-grid .qual-head h4 { color: var(--band); }
+.qual-grid .qual-icon { background: var(--band); color: var(--washi); }
+.qual-grid .qual-stats dt { color: var(--band); }
+.qual-grid .qual-stats dd { color: var(--text); }
+.qual-grid .qual-card .qual-big {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 2.2rem;
+  line-height: 1;
+  color: var(--band);
+  margin: 2px 0 8px;
+}
+.pub-list {
+  list-style: none;
+  margin: 0;
+  padding: 12px 0 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+.pub-type {
+  display: block;
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  color: var(--band);
+}
+.qual-grid .qual-langs { margin-bottom: 12px; }

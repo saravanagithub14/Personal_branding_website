@@ -16,13 +16,12 @@ from urllib.parse import quote
 
 # --------------------------------------------------------------------------- paths
 
-SITE_ROOT = Path(os.environ.get("SITE_ROOT") or Path(__file__).resolve().parent.parent)
+SITE_ROOT = Path(os.environ.get("SITE_ROOT") or Path(__file__).resolve().parent.parent / "site")
 
 # Public base URL, e.g. "https://example.com". Unset until the domain is live.
 SITE_BASE_URL = (os.environ.get("SITE_BASE_URL") or "").rstrip("/")
 
 # Folders that are never part of the public site.
-_EXCLUDED_DIRS = {"mcp_server", "assets", "node_modules", ".git", ".venv", "venv", "__pycache__"}
 
 
 # --------------------------------------------------------------------------- tiny DOM
@@ -142,7 +141,7 @@ def parse_html(source: str) -> Node:
 class Page:
     slug: str          # "home", "about", "ai-trainer-in-kerala", ...
     file: str          # path relative to SITE_ROOT, posix style
-    path: str          # public URL path, e.g. "/about.html", "/ai-mentor/"
+    path: str          # public URL path, e.g. "/about.html", "/ai-mentor.html"
 
     @property
     def url(self) -> str | None:
@@ -153,32 +152,18 @@ _cache: dict[str, tuple[float, Node]] = {}
 
 
 def _file_to_path(rel: str) -> str:
-    if rel == "index.html":
-        return "/"
-    if rel.endswith("/index.html"):
-        return "/" + rel[: -len("index.html")]
-    return "/" + rel
+    return "/" if rel == "index.html" else "/" + rel
 
 
 def _slug_for(rel: str) -> str:
-    if rel == "index.html":
-        return "home"
-    if rel.endswith("/index.html"):
-        return rel.split("/")[0]
-    return rel[: -len(".html")]
+    return "home" if rel == "index.html" else rel[: -len(".html")]
 
 
 def discover_pages() -> list[Page]:
-    files: list[str] = []
-    for item in sorted(SITE_ROOT.iterdir()):
-        if item.is_file() and item.suffix == ".html":
-            files.append(item.name)
-        elif item.is_dir() and item.name not in _EXCLUDED_DIRS and not item.name.startswith("."):
-            if (item / "index.html").is_file():
-                files.append(f"{item.name}/index.html")
+    """Every page is an .html file in the site root. Home first, then alphabetical."""
+    files = [item.name for item in SITE_ROOT.glob("*.html")]
     pages = [Page(_slug_for(f), f, _file_to_path(f)) for f in files]
-    # Home first, then top-level pages, then the service landing pages
-    return sorted(pages, key=lambda p: (p.slug != "home", "/" in p.file, p.file))
+    return sorted(pages, key=lambda p: (p.slug != "home", p.file))
 
 
 def get_page(slug: str) -> Page:
@@ -249,6 +234,8 @@ def experience() -> list[dict]:
     page = get_page("experience")
     out = []
     for group in main_node(page).find_all("div", cls="timeline-group"):
+        if "timeline-group--education" in group.classes:
+            continue  # degrees live in the same page; see education()
         title_node = group.find(cls="timeline-group-title")
         group_title = title_node.inline_text() if title_node else ""
         area = "research" if "research" in group_title.lower() else "ai"
@@ -272,6 +259,82 @@ def experience() -> list[dict]:
                 "current": "is-current" in item.classes,
             })
     return out
+
+
+def education() -> dict:
+    """Degrees and qualifications, from the Education section of the Experience page."""
+    page = get_page("experience")
+    section = next((n for n in main_node(page).find_all("section") if n.attrs.get("id") == "education"), None)
+    if section is None:
+        return {"degrees": [], "qualifications": []}
+    degrees = []
+    group = section.find("div", cls="timeline-group--education")
+    timeline = group.find("ol", cls="timeline") if group else None
+    for item in timeline.children if timeline else []:
+        if not isinstance(item, Node) or item.tag != "li":
+            continue
+        body = item.find(cls="timeline-body")
+        tags = body.find("ul", cls="tags")
+        degrees.append({
+            "dates": item.find(cls="timeline-when").inline_text(),
+            "degree": (body.find("h4") or body.find("h3")).inline_text(),
+            "institution": body.find("p", cls="timeline-org").inline_text(),
+            "details": " ".join(p.inline_text() for p in body.find_all("p", cls="timeline-desc")),
+            "subjects": [li.inline_text() for li in tags.find_all("li")] if tags else [],
+        })
+    qualifications = []
+    for card in section.find_all("div", cls="qual-card"):
+        head = card.find(cls="qual-head")
+        name = head.inline_text() if head else ""
+        text = card.inline_text()
+        qualifications.append({"name": name, "details": text[len(name):].strip() if text.startswith(name) else text})
+    return {"degrees": degrees, "qualifications": qualifications}
+
+
+def skills() -> dict:
+    """Focus areas and skill groups from the Skills page."""
+    page = get_page("skills")
+    main = main_node(page)
+    focus = [{"area": c.find("h3").inline_text(), "note": c.find("p").inline_text()}
+             for c in main.find_all("a", cls="focus-card")]
+    groups = []
+    for group in main.find_all("div", cls="skill-group"):
+        head = group.find(cls="skill-group-head")
+        groups.append({
+            "id": group.attrs.get("id"),
+            "group": head.find("h3").inline_text(),
+            "summary": head.find("p").inline_text(),
+            "skills": [{"name": t.find("strong").inline_text(), "note": t.find("span").inline_text()}
+                       for t in group.find_all("li", cls="skill-tile")],
+        })
+    return {"focus_areas": focus, "groups": groups}
+
+
+def publications() -> dict:
+    """Stats and publications from the Publications page."""
+    page = get_page("publications")
+    main = main_node(page)
+    stats_node = main.find("dl", cls="pubs-stats")
+    stats = {}
+    for item in stats_node.find_all("div") if stats_node else []:
+        dt, dd = item.find("dt"), item.find("dd")
+        if dt and dd:
+            stats[dd.inline_text()] = dt.inline_text()
+    items = []
+    for card in main.find_all("article", cls="pubs-card"):
+        title = card.find("h3", cls="pubs-title")
+        link = title.find("a") if title else None
+        tags = card.find("ul", cls="tags")
+        items.append({
+            "type": card.find("p", cls="pub-type").inline_text(),
+            "title": title.inline_text() if title else "",
+            "url": link.attrs.get("href") if link else None,
+            "authors": (card.find("p", cls="pubs-authors") or Node("p", {}, None)).inline_text(),
+            "venue": (card.find("p", cls="pubs-meta") or Node("p", {}, None)).inline_text(),
+            "summary": (card.find("p", cls="pubs-summary") or Node("p", {}, None)).inline_text(),
+            "topics": [li.inline_text() for li in tags.find_all("li")] if tags else [],
+        })
+    return {"stats": stats, "publications": items}
 
 
 def projects() -> list[dict]:

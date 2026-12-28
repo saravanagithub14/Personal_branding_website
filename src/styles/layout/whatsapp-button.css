@@ -1,0 +1,28 @@
+/* Floating WhatsApp button, on every page */
+.wa-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 10px 20px 10px 16px;
+  background: var(--band);
+  color: var(--washi);
+  border: 2px solid var(--washi);
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 14px 30px -14px rgba(46, 34, 16, 0.75);
+  transition: transform 0.18s ease, background-color 0.18s ease;
+}
+.wa-float:hover { background: var(--band-deep); transform: translateY(-2px); text-decoration: none; }
+.wa-float:focus-visible { outline: 3px solid var(--band); outline-offset: 3px; }
+@media (max-width: 639px) {
+  .wa-float { right: 16px; bottom: 16px; width: 56px; height: 56px; padding: 0; justify-content: center; }
+  .wa-float-label { display: none; }    /* icon only; the link keeps its aria-label */
+}
+@media (prefers-reduced-motion: reduce) { .wa-float { transition: none; } }
+@media print { .wa-float { display: none; } }

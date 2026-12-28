@@ -1,0 +1,53 @@
+/* Numbered points (what you leave with, how it works) */
+.points {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 16px;
+  counter-reset: pt;
+}
+@media (min-width: 760px) {
+  .points { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+}
+.points li {
+  counter-increment: pt;
+  background: var(--washi-deep);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--band);
+  border-radius: var(--radius);
+  padding: 22px 22px 24px;
+}
+.points li::before {
+  content: counter(pt, decimal-leading-zero);
+  display: block;
+  font-family: var(--font-head);
+  font-weight: 700;
+  color: var(--band);
+  margin-bottom: 8px;
+}
+.points h3 { margin-bottom: 0.4em; }
+.points p { font-size: 1.02rem; }
+
+.check-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.check-list li {
+  position: relative;
+  padding: 12px 0 12px 32px;
+  border-top: 1px solid var(--line);
+}
+.check-list li:last-child { border-bottom: 1px solid var(--line); }
+.check-list li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 1.3em;
+  width: 14px;
+  height: 7px;
+  border-left: 2px solid var(--band);
+  border-bottom: 2px solid var(--band);
+  transform: rotate(-45deg);
+}

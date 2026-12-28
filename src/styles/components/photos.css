@@ -1,0 +1,77 @@
+/* ---------- Image slots (empty frames until real photos arrive) ----------
+   To fill one: replace the whole <div class="img-slot ..."> with
+   <img class="photo photo--portrait" src="..." width=".." height=".." alt="..." loading="lazy">
+   using the same aspect modifier. Drop loading="lazy" for the hero image. */
+
+.img-slot {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  background:
+    repeating-linear-gradient(135deg, transparent 0 14px, rgba(46, 34, 16, 0.045) 14px 15px),
+    var(--washi-deep);
+  border: 1.5px dashed var(--line-strong);
+  border-radius: var(--radius);
+  overflow: hidden;
+  color: var(--text);
+}
+.img-slot-ico {                          /* 48px pixel camera, centred above the label */
+  position: absolute;
+  left: calc(50% - 24px);
+  top: calc(50% - 44px);
+  opacity: 0.38;
+}
+.img-slot-label {
+  position: relative;
+  margin: 0;
+  padding: 14px 16px;
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+.img-slot-label small {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.85rem;
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  opacity: 0.75;
+}
+
+.section--dark .img-slot,
+.cta .img-slot {
+  color: var(--washi);
+  background:
+    repeating-linear-gradient(135deg, transparent 0 14px, rgba(255, 252, 240, 0.05) 14px 15px),
+    rgba(255, 252, 240, 0.06);
+  border-color: var(--line-on-dark);
+}
+
+.img-slot--portrait,  .photo--portrait  { aspect-ratio: 4 / 5; }
+.img-slot--landscape, .photo--landscape { aspect-ratio: 3 / 2; }
+.img-slot--wide,      .photo--wide      { aspect-ratio: 16 / 9; }
+.img-slot--square,    .photo--square    { aspect-ratio: 1 / 1; }
+
+.photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: var(--radius);
+  background: var(--washi-deep);
+}
+
+/* Gallery */
+.gallery {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr 1fr;
+}
+.gallery > :first-child { grid-column: span 2; }
+@media (min-width: 860px) {
+  .gallery { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .gallery > :first-child { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; height: 100%; }
+}
+@media (max-width: 479px) {
+  .gallery .img-slot-label small { display: none; }
+}

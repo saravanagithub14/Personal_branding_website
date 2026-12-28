@@ -12,6 +12,9 @@ It reads the HTML pages each time it's asked, so its answers always match the li
 | `get_page(slug)` | The visible text of one page |
 | `get_services` | The six training and mentoring services, with links to detail pages |
 | `get_experience(area)` | Roles with dates, organisation, description and skills (`all`, `ai` or `research`) |
+| `get_education` | Degrees with dates, institution and details; UGC-NET, publications and languages |
+| `get_skills(group)` | Four focus areas and six skill groups, each skill with a short note |
+| `get_publications` | Publication counts and the publications listed on the site |
 | `get_projects` | AI project areas and the tools used |
 | `get_faq` | The FAQ from the AI trainer in Kerala page |
 | `get_contact` | Email, WhatsApp link, profiles, base city, cities covered, booking and fees policy |
@@ -56,7 +59,7 @@ Restart Claude Desktop after saving.
 | Variable | Default | Use |
 | --- | --- | --- |
 | `SITE_BASE_URL` | unset | The live domain, e.g. `https://example.com`. Once set, results include full URLs. |
-| `SITE_ROOT` | the repo root | Where the HTML pages live |
+| `SITE_ROOT` | the `site/` folder | Where the HTML pages live |
 
 ## Tests
 
@@ -75,7 +78,7 @@ The server relies on the page markup, so keep these class names if you restyle t
 | --- | --- | --- |
 | Experience | `experience.html` | `.timeline-group`, `.timeline-when`, `.timeline-org`, `.timeline-desc`, `.tags` |
 | Services and projects | `services.html`, `projects.html` | `li.service` cards |
-| FAQ | `ai-trainer-in-kerala/index.html` | `[data-faq-item]` |
+| FAQ | `ai-trainer-in-kerala.html` | `[data-faq-item]` |
 | Contact | `contact.html` | `mailto:` link, `wa.me` link, `.cities` list |
 
 If any of these change, the tests will fail and show what broke.

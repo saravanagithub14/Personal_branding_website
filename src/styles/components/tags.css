@@ -1,0 +1,19 @@
+/* ---------- Tags ---------- */
+
+.tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 4px 0 0;
+  padding: 0;
+}
+.tags li {
+  font-size: 0.88rem;
+  padding: 2px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-variant: small-caps;
+  letter-spacing: 0.06em;
+  color: var(--band);
+}
