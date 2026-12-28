@@ -32,8 +32,8 @@ Hard rules for the whole command:
      saying so.
 
 2. **List what to audit.**
-   - 14 pages, all in `site/`: `index.html`, `about.html`, `experience.html`, `skills.html`, `publications.html`,
-     `services.html`, `projects.html`, `blog.html`, `contact.html`, `reviews.html`,
+   - 15 pages, all in `site/`: `index.html`, `about.html`, `experience.html`, `skills.html`, `publications.html`,
+     `services.html`, `projects.html`, `blog.html`, `contact.html`, `reviews.html`, `videos.html`,
      `ai-trainer-in-kerala.html`, `corporate-ai-training.html`, `ai-workshops.html`, `ai-mentor.html`.
    - Site level, also in `site/`: `sitemap.xml`, `robots.txt`, and `assets/js/main.js` (it builds the FAQPage JSON-LD).
    - If there are more or fewer pages than this, say so.
@@ -55,7 +55,7 @@ Hard rules for the whole command:
    - the generative AI search guidance
    - leftover `TODO` in shipped markup
 
-4. **Check the site level.** `sitemap.xml` lists all 14 pages with clean canonical URLs,
+4. **Check the site level.** `sitemap.xml` lists all 15 pages with clean canonical URLs,
    `robots.txt` allows them and points to the sitemap. Add HTTPS and redirect notes for
    `https://www.saravanar.in`.
 
