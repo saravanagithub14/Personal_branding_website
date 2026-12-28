@@ -108,7 +108,7 @@
 .nav-toggle[aria-expanded="true"] .nav-ico-open { display: none; }
 .nav-toggle[aria-expanded="true"] .nav-ico-close { display: block; }
 
-@media (max-width: 1199px) {
+@media (max-width: 1279px) {
   .js .nav-toggle { display: inline-flex; }
 
   .js .site-nav {
@@ -153,7 +153,7 @@
 .site-nav .has-sub { position: relative; }
 .site-nav .has-sub > a { display: flex; align-items: center; gap: 2px; }
 
-@media (min-width: 1200px) {
+@media (min-width: 1280px) {
   .site-nav .sub-nav {
     position: absolute;
     top: 100%;
@@ -191,7 +191,7 @@
   }
 }
 
-@media (max-width: 1199px) {
+@media (max-width: 1279px) {
   .site-nav .sub-nav {
     display: flex;
     padding: 0 0 0 20px;

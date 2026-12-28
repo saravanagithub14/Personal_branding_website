@@ -28,7 +28,7 @@
         toggle.focus();
       }
     });
-    window.matchMedia('(min-width: 1200px)').addEventListener('change', function (mq) {
+    window.matchMedia('(min-width: 1280px)').addEventListener('change', function (mq) {
       if (mq.matches) setNav(false);
     });
   }

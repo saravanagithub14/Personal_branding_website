@@ -1,0 +1,12 @@
+{
+  "name": "saravanar-site-scripts",
+  "private": true,
+  "description": "Only for the 3D reviews page. Run: npm install, then npm run build:3d",
+  "scripts": {
+    "build:3d": "esbuild src/scripts/reviews-3d.js --bundle --minify --format=esm --target=es2020 --legal-comments=eof --outfile=site/assets/js/reviews-3d.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "three": "0.188.0"
+  }
+}
