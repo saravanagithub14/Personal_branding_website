@@ -10,16 +10,17 @@ After changing anything in `src/` or `site/assets/js/`, run:
 python tools/build.py
 ```
 
-It needs Python only, with nothing to install. It's safe to run any time.
+It needs Python only, with nothing to install. It's safe to run any time. The one exception is the 3D ring on the reviews page: after changing `src/scripts/reviews-3d.js`, run `npm install` once and then `npm run build:3d` (needs Node.js).
 
 ## Where things are
 
 ```
 site/                         Everything that goes online
-  index.html, about.html, ...   the 13 pages, edit their content directly
+  index.html, about.html, ...   the 14 pages, edit their content directly
   assets/                       images, icons, scripts, and the finished stylesheet
     css/styles.css                built from src/styles, don't edit it
     js/main.js                    menu, FAQ, contact form, animations
+    js/reviews-3d.js              the 3D ring on reviews.html, built from src/scripts
   sitemap.xml, robots.txt       for search engines
 
 src/                          The parts you edit that feed every page
@@ -31,6 +32,7 @@ src/                          The parts you edit that feed every page
     components/                   buttons, cards, tags, FAQ and so on
     pages/                        styles for one page only
     effects/                      paper texture, scroll animation, printing
+  scripts/reviews-3d.js         source of the 3D reviews ring (npm install, then npm run build:3d)
   photos/                       full-size original photos (not published)
   page-template.html            the starting point for a new page
   redirects.txt                 old addresses that lead to renamed pages

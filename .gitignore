@@ -22,3 +22,6 @@ tools/icon-test.html
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Node packages for the 3D reviews page (npm install brings them back)
+node_modules/

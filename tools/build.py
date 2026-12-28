@@ -63,6 +63,7 @@ SETTING = re.compile(r'(\w+)="([^"]*)"')
 VALUE = re.compile(r"\{\{(\w+)(?:\|([^}]*))?\}\}")
 IMPORT = re.compile(r'^@import "([^"]+)";', re.M)
 DROPDOWN = re.compile(r'<li class="has-sub">.*?</ul>', re.S)
+PAGE_SCRIPT = re.compile(r'(src="(assets/js/[\w./-]+\.js)\?v=)[0-9a-f]{8}"')   # a script only some pages load
 
 
 class BuildError(Exception):
@@ -147,6 +148,8 @@ def build_page(html: str, page_name: str, versions: dict[str, str]) -> str:
         return match["start"] + shared_part(match["name"], settings, page_name) + match["end"]
 
     html = SHARED_BLOCK.sub(fill_block, html)
+    # A page's own script gets the same kind of version tag as main.js.
+    html = PAGE_SCRIPT.sub(lambda m: f'{m[1]}{version(read(SITE / m[2]))}"', html)
     if len(re.findall(r"<!-- /?shared:", html)) != 2 * len(found):
         raise BuildError(f"{page_name}: a shared: marker is misspelt or not closed")
     missing = [part for part in REQUIRED_PARTS if part not in found]
