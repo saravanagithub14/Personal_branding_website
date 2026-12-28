@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hina+Mincho&family=Noto+Sans+JP:wght@400;500;700&display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css?v=fa516b43">
+  <link rel="stylesheet" href="assets/css/styles.css?v=7a14a154">
   <script src="assets/js/main.js?v=5f831908" defer></script>
   <!-- /shared:head -->
   <!-- Every fact here is also visible on the page. -->
@@ -80,10 +80,10 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html"><span class="seal" lang="ja" aria-hidden="true">鶴</span><span class="brand-text"><span class="brand-name">Orizuru <span lang="ja">折り鶴</span></span><span class="brand-person">Saravana Perumal R</span></span></a>
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/img/logo.svg" width="57" height="40" alt=""><span class="brand-text"><span class="brand-name">Saravana Perumal R</span><span class="brand-person">Your neighbourhood AI mentor</span></span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <svg class="ico ico-menu nav-ico-open" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 18H4v-2h16zm0-5H4v-2h16zm0-5H4V6h16z"/></svg><svg class="ico ico-x nav-ico-close" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7 19H5v-2h2zm12 0h-2v-2h2zM9 15v2H7v-2zm8 2h-2v-2h2zm-6-2H9v-2h2zm4 0h-2v-2h2zm-2-2h-2v-2h2zm-2-2H9V9h2zm4 0h-2V9h2zM9 9H7V7h2zm8 0h-2V7h2zM7 7H5V5h2zm12 0h-2V5h2z"/></svg>
-        Menu
+        <span class="nav-toggle-text">Menu</span>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul>
@@ -125,10 +125,7 @@
           <p>I didn't start in tech. I started in a biology lab, working on stem cells, vaccines and 3D bioprinted skin. I taught myself AI from scratch, built my own projects, and then started teaching it. So when you tell me AI feels too technical, I know exactly where you're stuck. I was there.</p>
         </div>
         <div class="hero-media">
-          <!-- IMAGE (hero, no lazy-load): <img class="photo photo--portrait" src="assets/img/saravana-perumal-r.webp" width="800" height="1000" alt="Saravana Perumal R, AI trainer and mentor in Trivandrum, Kerala" fetchpriority="high"> -->
-          <div class="img-slot img-slot--portrait" aria-hidden="true"><svg class="ico ico-camera img-slot-ico ico-48" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 5h4v2H4zm4-2h8v2H8zm8 2h4v2h-4zM2 7h2v12H2zm2 12h16v2H4zM20 7h2v12h-2zM10 8h4v2h-4zm0 6h4v2h-4zm-2-4h2v4H8zm6 0h2v4h-2z"/></svg>
-            <p class="img-slot-label">Photo: portrait of Saravana<small>saravana-perumal-r.webp · 4:5 · 800×1000</small></p>
-          </div>
+          <img class="photo photo--portrait" src="assets/img/photos/saravana-perumal-r-portrait.webp" width="800" height="1000" alt="Portrait of Saravana Perumal R, AI trainer and mentor in Trivandrum" fetchpriority="high" decoding="async">
         </div>
       </div>
     </section>
@@ -138,7 +135,7 @@
         <ul aria-label="At a glance">
           <li>About 6 years in research</li>
           <li>18 AI projects built</li>
-          <li>100+ learners trained and mentored</li>
+          <li>500+ students mentored</li>
           <li>English, Malayalam, Tamil and Hindi</li>
         </ul>
       </div>
@@ -149,8 +146,10 @@
         <ul>
           <li><a href="#glance">At a glance</a></li>
           <li><a href="#story">My story</a></li>
+          <li><a href="#first-student">First student</a></li>
           <li><a href="#career">Career</a></li>
           <li><a href="#research">Research</a></li>
+          <li><a href="#leaving-the-lab">Leaving the lab</a></li>
           <li><a href="#education">Education</a></li>
           <li><a href="#build">What I build</a></li>
           <li><a href="#teaching">Teaching</a></li>
@@ -190,6 +189,19 @@
         <!-- IMAGE: <img class="photo photo--portrait" src="assets/img/saravana-research-lab.webp" width="800" height="1000" alt="Saravana Perumal R during his research years" loading="lazy"> -->
         <div class="img-slot img-slot--portrait reveal" aria-hidden="true" style="max-width:460px"><svg class="ico ico-camera img-slot-ico ico-48" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 5h4v2H4zm4-2h8v2H8zm8 2h4v2h-4zM2 7h2v12H2zm2 12h16v2H4zM20 7h2v12h-2zM10 8h4v2h-4zm0 6h4v2h-4zm-2-4h2v4H8zm6 0h2v4h-2z"/></svg>
           <p class="img-slot-label">Photo: Saravana in the lab, research years<small>saravana-research-lab.webp · 4:5</small></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="first-student" aria-labelledby="first-title" style="padding-top:0">
+      <div class="container">
+        <div class="section-head story-text reveal">
+          <span class="eyebrow">Where teaching started</span>
+          <h2 id="first-title">My first student hated maths</h2>
+          <p>During my bachelor&rsquo;s degree, I was struggling to meet my expenses. A kind neighbour asked me to teach her daughter. She was about eight, and she hated maths. Within a year, she began not to.</p>
+          <p>When I left town for my master&rsquo;s, she gave me a gift. It has been framed on my table ever since.</p>
+          <p>People ask how a biotechnology student ended up building AI. Biology taught me to ask, test and accept when I&rsquo;m wrong. Maths taught me to break an ugly problem into smaller ones. The tools changed. The thinking didn&rsquo;t.</p>
+          <p>So if your degree doesn&rsquo;t match your dream, come and sit down. We&rsquo;ll start from what you already know, and go one fold at a time.</p>
         </div>
       </div>
     </section>
@@ -316,6 +328,19 @@
           </li>
         </ul>
         <p class="about-more reveal"><a class="card-link" href="publications.html">All my publications<svg class="ico ico-arrow-right" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M4 11v2h16v-2zm12 2v2h2v-2zm-2 2v2h2v-2zm-2 2v2h2v-2zm4-6V9h2v2z"/><path d="M14 15V7h2v8zm-2 2V5h2v12z"/></g></svg></a></p>
+      </div>
+    </section>
+
+    <section class="section" id="leaving-the-lab" aria-labelledby="leave-title" style="padding-top:0">
+      <div class="container">
+        <div class="section-head story-text reveal">
+          <span class="eyebrow">Leaving the lab</span>
+          <h2 id="leave-title">Why I left research for AI</h2>
+          <p><strong>Failed experiments never made me quit. The successful ones did.</strong></p>
+          <p>After more than four years at SCTIMST, I had positive results and a lot of data, and no good way to interpret it. My guide didn&rsquo;t know how. My seniors didn&rsquo;t know. I didn&rsquo;t either. When I went looking for help, the answers kept pointing to Python, programming and AI, and I couldn&rsquo;t follow them on my own. I&rsquo;d hit a wall, and the only way forward was to stop and take a detour.</p>
+          <p>It was scary. I didn&rsquo;t know how I&rsquo;d meet my monthly expenses, and I was leaving the only field I believed I was good at. My family didn&rsquo;t really know what I was doing, but they trusted me. Friends told me to stay one more year and finish the study. They meant well, but it isn&rsquo;t easy for me to work without a purpose.</p>
+          <p>So in 2023 I made the switch. I still learn the way the lab taught me: I look for proof. I read books, research articles and websites, and I ask mentors. If you&rsquo;re sitting on data you can&rsquo;t make sense of, I&rsquo;ve been exactly there.</p>
+        </div>
       </div>
     </section>
 
@@ -462,15 +487,12 @@
           <h2 id="teach-title">Teaching experience</h2>
           <p>I've been teaching since 2013, starting with biology and school-level mathematics. Today I teach machines how to behave like humans, and teach humans how to use, and build, machines that behave like humans.</p>
           <p>I started teaching AI in February 2024. I created workshops and learning material, taught statistics, Python, machine learning and generative AI, and mentored students through placements. I now train students, working professionals and teams in generative AI and agentic AI.</p>
-          <p>I've trained and mentored more than 100 students and professionals, through workshops, courses and one-on-one mentoring.</p>
+          <p>I've mentored more than 500 students and professionals, through workshops, courses and one-on-one mentoring.</p>
           <div class="btn-row" style="margin-top:1.6rem">
             <a class="btn btn--primary" href="services.html">See what I teach</a>
           </div>
         </div>
-        <!-- IMAGE: <img class="photo photo--landscape" src="assets/img/ai-workshop-kerala.webp" width="900" height="600" alt="Saravana Perumal R, AI trainer in Kerala, teaching a generative AI workshop" loading="lazy"> -->
-        <div class="img-slot img-slot--landscape reveal" aria-hidden="true"><svg class="ico ico-camera img-slot-ico ico-48" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 5h4v2H4zm4-2h8v2H8zm8 2h4v2h-4zM2 7h2v12H2zm2 12h16v2H4zM20 7h2v12h-2zM10 8h4v2h-4zm0 6h4v2h-4zm-2-4h2v4H8zm6 0h2v4h-2z"/></svg>
-          <p class="img-slot-label">Photo: Saravana teaching a class<small>ai-workshop-kerala.webp · 3:2</small></p>
-        </div>
+        <img class="photo photo--landscape reveal" src="assets/img/photos/explaining-to-college-students.webp" width="900" height="600" alt="Saravana Perumal R explaining an idea to students in a college computer lab" loading="lazy" decoding="async">
       </div>
     </section>
 
@@ -555,13 +577,14 @@
       </div>
     </section>
 
-    <section class="section" id="orizuru" aria-labelledby="orizuru-title" style="padding-top:0">
+    <section class="section" id="paper-crane" aria-labelledby="crane-title" style="padding-top:0">
       <div class="container">
         <div class="about-note reveal">
-          <span class="seal" lang="ja" aria-hidden="true">鶴</span>
+          <img class="about-note-logo" src="assets/img/logo.svg" width="114" height="80" alt="" loading="lazy">
           <div>
-            <h2 id="orizuru-title">Why the site is called Orizuru</h2>
-            <p>Orizuru (<span lang="ja">折り鶴</span>) is Japanese for a folded paper crane. An old saying goes that if you fold a thousand of them, you get a wish.</p>
+            <h2 id="crane-title">Why I chose a paper crane</h2>
+            <p>In Hiroshima, a girl named Sadako Sasaki folded paper cranes from her hospital bed. She was two when the atomic bomb fell on her city, and at twelve she developed leukaemia because of it. Tradition says a thousand cranes earn a wish. She folded more than 1,000, and kept folding. She did not get well. She died on 25 October 1955. But people around the world still fold cranes because of her.</p>
+            <p>I keep a paper crane as my symbol to remember two things: small, patient work matters, and so does who you do it for.</p>
             <p>A crane starts as a flat sheet of paper. No single fold is hard, and it doesn't look like much until the last few. Learning AI is like that. One fold at a time.</p>
           </div>
         </div>
@@ -636,7 +659,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <p class="footer-brand"><span class="seal" lang="ja" aria-hidden="true">鶴</span><span>Orizuru <span lang="ja">折り鶴</span></span></p>
+          <p class="footer-brand"><img class="footer-logo" src="assets/img/logo-badge.svg" width="48" height="48" alt="" loading="lazy"><span>Saravana Perumal R</span></p>
           <address style="font-style:normal">
             <p>Saravana Perumal R, AI trainer and mentor, Trivandrum (Thiruvananthapuram), Kerala, India. Available in person across Kerala and online across India.</p>
           </address>
@@ -678,7 +701,7 @@
           </ul>
         </div>
       </div>
-      <p class="footer-base">&copy; <span data-year>2026</span> Orizuru (<span lang="ja">折り鶴</span>) · Saravana Perumal R</p>
+      <p class="footer-base">&copy; <span data-year>2026</span> Saravana Perumal R</p>
     </div>
   </footer>
   <a class="wa-float" href="https://wa.me/917012753018?text=Hi%20Saravana%2C%20I%27d%20like%20to%20know%20more%20about%20your%20AI%20training." target="_blank" rel="noopener" aria-label="Message Saravana on WhatsApp"><svg class="ico ico-whatsapp" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 20h14v2H2V6h2zm16 0h-2v-2h2zm-9-9H9v2h2v2h2v-2h4v5h-7v-1H9v-2H7v-1H6V7h5zm11 7h-2V6h2zM6 6H4V4h2zm14 0h-2V4h2zm-2-2H6V2h12z"/></svg><span class="wa-float-label">WhatsApp</span></a>

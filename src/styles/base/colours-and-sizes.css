@@ -1,6 +1,6 @@
 /* ==========================================================================
    Saravana Perumal R, AI trainer site
-   Brand:   Orizuru (折り鶴), the paper crane
+   Brand:   the paper crane (logo: docs/logo-guide.png)
    Palette: washi paper, ink brown, band brown, amber and crane oranges
    Type:    Hina Mincho (headings, 400 only), Noto Sans JP (body, buttons, nav)
    ========================================================================== */
@@ -14,7 +14,7 @@
   --amber: #B35A00;                    /* accent lines and borders (4.67:1 on paper, so no small text) */
   --surface: #FFEE9E;                  /* warm yellow surface */
   --sun: #FFC82E;                      /* sun highlight, button on the ink band */
-  --seal: #A33D16;                     /* red-brown hanko seal (paper text 6.3:1) */
+  --seal: #A33D16;                     /* red-brown accent line (paper text 6.3:1) */
   --crane: #FF9F1C;                    /* crane orange: hand-drawn marks */
   --footer: #3F4650;                   /* slate footer (D26 spec) */
 

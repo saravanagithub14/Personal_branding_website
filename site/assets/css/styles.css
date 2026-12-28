@@ -4,7 +4,7 @@
 
 /* ==========================================================================
    Saravana Perumal R, AI trainer site
-   Brand:   Orizuru (折り鶴), the paper crane
+   Brand:   the paper crane (logo: docs/logo-guide.png)
    Palette: washi paper, ink brown, band brown, amber and crane oranges
    Type:    Hina Mincho (headings, 400 only), Noto Sans JP (body, buttons, nav)
    ========================================================================== */
@@ -18,7 +18,7 @@
   --amber: #B35A00;                    /* accent lines and borders (4.67:1 on paper, so no small text) */
   --surface: #FFEE9E;                  /* warm yellow surface */
   --sun: #FFC82E;                      /* sun highlight, button on the ink band */
-  --seal: #A33D16;                     /* red-brown hanko seal (paper text 6.3:1) */
+  --seal: #A33D16;                     /* red-brown accent line (paper text 6.3:1) */
   --crane: #FF9F1C;                    /* crane orange: hand-drawn marks */
   --footer: #3F4650;                   /* slate footer (D26 spec) */
 
@@ -196,20 +196,19 @@ a:hover { text-decoration-thickness: 2px; }
 .brand-name { font-family: var(--font-head); font-size: 1.3rem; color: var(--sumi); }
 .brand-person { font-size: 0.82rem; letter-spacing: 0.06em; color: var(--text); }
 
-/* Hanko seal (decorative, aria-hidden in the markup) */
-.seal {
-  display: inline-grid;
-  place-items: center;
-  flex: none;
-  width: 40px;
-  height: 40px;
-  background: var(--seal);
-  color: var(--washi);
-  border-radius: 4px;
-  transform: rotate(-3deg);
-  font-family: var(--font-head);
-  font-size: 24px;
-  line-height: 1;
+/* Paper crane logo (docs/logo-guide.png). Never recolour, stretch or fade it. */
+.brand-logo { display: block; flex: none; width: 57px; height: 40px; }
+@media (max-width: 479px) {                 /* phones: make room for the Menu button */
+  .header-inner { gap: 12px; }
+  .brand { gap: 8px; }
+  .brand-logo { width: 46px; height: 32px; }
+  .brand-name { font-size: 1.12rem; }
+  .brand-person { font-size: 0.74rem; letter-spacing: 0.02em; }
+  .nav-toggle { padding: 8px 10px; }
+}
+@media (max-width: 379px) {                 /* small phones: icon-only button, "Menu" stays for screen readers */
+  .nav-toggle { gap: 0; }
+  .nav-toggle-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
 
 .site-nav ul {
@@ -381,6 +380,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 .section-head { max-width: 760px; margin-bottom: clamp(24px, 3.5vw, 40px); }
 .section-head p { font-size: 1.1rem; }
+.story-text { margin-bottom: 0; }             /* a section-head that is the whole section: a story told in text */
 
 /* Two column split */
 .split {
@@ -448,6 +448,7 @@ a:hover { text-decoration-thickness: 2px; }
   color: var(--washi);
   margin: 0 0 0.8rem;
 }
+.footer-logo { display: block; flex: none; width: 48px; height: 48px; }
 
 .footer-label {
   font-variant: small-caps;
@@ -749,6 +750,7 @@ svg.ico.ico-48 { font-size: 48px; }
   border-radius: var(--radius) var(--radius) 0 0;
 }
 .service .img-slot { border-width: 0 0 1.5px; }
+.service .photo { max-width: none; }          /* bleed to the card edges: img has max-width 100% by default */
 .service-link {
   display: inline-flex;
   align-items: center;
@@ -2016,7 +2018,7 @@ svg.ico.ico-48 { font-size: 48px; }
 
 .about-more { margin-top: 8px; }
 
-/* ---------- Why Orizuru ---------- */
+/* ---------- Why a paper crane ---------- */
 
 .about-note {
   display: flex;
@@ -2029,6 +2031,7 @@ svg.ico.ico-48 { font-size: 48px; }
   border-radius: var(--radius);
 }
 .about-note > div { max-width: 720px; }
+.about-note-logo { display: block; flex: none; width: 114px; height: 80px; }
 @media (max-width: 539px) {
   .about-note { flex-direction: column; gap: 16px; }
 }
@@ -2723,5 +2726,4 @@ body {
   .site-header, .nav-toggle, .cta .btn-row, .hero .btn-row { display: none; }
   .section--dark, .trust, .cta, .site-footer { background: none; color: #000; }
   .section--dark h2, .section--dark h3, .cta h2 { color: #000; }
-  .seal { border: 1px solid #000; }
 }

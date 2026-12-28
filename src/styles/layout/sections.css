@@ -14,6 +14,7 @@
 
 .section-head { max-width: 760px; margin-bottom: clamp(24px, 3.5vw, 40px); }
 .section-head p { font-size: 1.1rem; }
+.story-text { margin-bottom: 0; }             /* a section-head that is the whole section: a story told in text */
 
 /* Two column split */
 .split {

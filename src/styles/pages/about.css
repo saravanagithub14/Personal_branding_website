@@ -199,7 +199,7 @@
 
 .about-more { margin-top: 8px; }
 
-/* ---------- Why Orizuru ---------- */
+/* ---------- Why a paper crane ---------- */
 
 .about-note {
   display: flex;
@@ -212,6 +212,7 @@
   border-radius: var(--radius);
 }
 .about-note > div { max-width: 720px; }
+.about-note-logo { display: block; flex: none; width: 114px; height: 80px; }
 @media (max-width: 539px) {
   .about-note { flex-direction: column; gap: 16px; }
 }

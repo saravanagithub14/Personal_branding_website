@@ -2,11 +2,11 @@
    A new file must be added here. When two rules clash, the later file wins. */
 
 /* Base: used by everything */
-@import "base/colours-and-sizes.css";               /* Orizuru colours, fonts and spacing. Change a colour here, it changes everywhere. */
+@import "base/colours-and-sizes.css";               /* colours, fonts and spacing. Change a colour here, it changes everywhere. */
 @import "base/text-and-links.css";                  /* page background, headings, paragraphs, links */
 
 /* Layout: the frame around every page */
-@import "layout/header.css";                        /* logo seal, menu, Services dropdown */
+@import "layout/header.css";                        /* logo, menu, Services dropdown */
 @import "layout/sections.css";                      /* section spacing, dark bands, two-column rows */
 @import "layout/contact-band.css";                  /* "Let's plan your AI training" band */
 @import "layout/footer.css";

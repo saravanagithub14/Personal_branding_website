@@ -2,393 +2,393 @@
   "note": "Written by tools/seo_docs.py. pages is the reviewed baseline, URL to content hash.",
   "last_crawl": "2026-11-24T16:14:07Z",
   "last_checked": "2026-12-11T15:39:09Z",
-  "last_ack": "2026-12-11T15:45:05Z",
+  "last_ack": "2026-12-28T07:52:38Z",
   "pages": {
     "https://developers.google.com/search/docs": {
       "title": "Documentation to Improve SEO",
       "hash": "ae2e800bdeced9a9e1cdf8708bb6848aa6dde6b413b2912cc72a8bda374fb9e0",
       "file": "snapshots/docs.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance": {
       "title": "Overview of Search appearance topics",
       "hash": "bbb5d7ef7bced8be062698c17ec2ec835db65ac032aadada6bd1bdf978703010",
       "file": "snapshots/docs--appearance.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/ad-network-and-translation": {
       "title": "Enabling your ad network to work with translation-related Google Search features",
       "hash": "94d6078378d0335147271dfc1747197281374dc5a7e323f88a17b9ec78d43ac7",
       "file": "snapshots/docs--appearance--ad-network-and-translation.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/aggregator-feature": {
       "title": "Aggregator feature in Google Search",
       "hash": "99332adcb6395b96b951d7f87f0ac5aa1932ce8cde6f815721b01ab1c12df898",
       "file": "snapshots/docs--appearance--aggregator-feature.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/aggregator-features": {
       "title": "Regional differences in Search experience",
       "hash": "d7ba97fc12d93779de2ae9148be78c78b2471479c558ebbe0d6ddb55498a6f11",
       "file": "snapshots/docs--appearance--aggregator-features.md",
-      "checked": "2026-12-11",
+      "checked": "2026-12-28",
       "status": "gone"
     },
     "https://developers.google.com/search/docs/appearance/aggregator-unit": {
       "title": "Aggregator unit in Google Search",
       "hash": "3c0a5a8190043769c50c069a23b9061b3bfb79a4ce2d5270709ee3d28befc168",
       "file": "snapshots/docs--appearance--aggregator-unit.md",
-      "checked": "2026-12-11",
+      "checked": "2026-12-28",
       "status": "gone"
     },
     "https://developers.google.com/search/docs/appearance/ai-features": {
       "title": "AI features and your website",
       "hash": "59bd9e81c8d1cf08263c0dd2aed15f08e813bac953ceffe5c72aa1768f961df8",
       "file": "snapshots/docs--appearance--ai-features.md",
-      "checked": "2026-12-11",
+      "checked": "2026-12-28",
       "status": "gone"
     },
     "https://developers.google.com/search/docs/appearance/avoid-intrusive-interstitials": {
       "title": "Avoid intrusive interstitials and dialogs",
       "hash": "a70f848e36d533a135b7817cf760c6cf6aefede07bba7cb4721c8d3f7827b489",
       "file": "snapshots/docs--appearance--avoid-intrusive-interstitials.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/core-updates": {
       "title": "Google Search's core updates and your website",
       "hash": "682c04377d26e96025fa94f5f6913e654bcdf65bf7a1f059666c59b127265c86",
       "file": "snapshots/docs--appearance--core-updates.md",
-      "checked": "2026-12-11",
+      "checked": "2026-12-28",
       "status": "gone"
     },
     "https://developers.google.com/search/docs/appearance/core-web-vitals": {
       "title": "Understanding Core Web Vitals and Google search results",
       "hash": "fc8e4154d0f2e916c9c2ae1f8265c34327d95a0c76c028f273e8f9002e33f33c",
       "file": "snapshots/docs--appearance--core-web-vitals.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/ecosystem-carousel": {
       "title": "Ecosystem carousel in Google Search",
       "hash": "a4196404cdf54212d93d16fc65dfeea75d23d3947c1db98d6eab2e1f52a47476",
       "file": "snapshots/docs--appearance--ecosystem-carousel.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/enable-web-stories": {
       "title": "Enable Web Stories on Google",
       "hash": "b355340b3000c2f80b565fdf5ddd9f1ae980fff8fd7d44c6020c21c88d449fb9",
       "file": "snapshots/docs--appearance--enable-web-stories.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/enriched-search-results": {
       "title": "Enriched search results",
       "hash": "1f7925d721aa24fba73d3a84b50f9a96ed0243381b89d4469b8a9801dd75cfff",
       "file": "snapshots/docs--appearance--enriched-search-results.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/establish-business-details": {
       "title": "Establish your business details with Google",
       "hash": "78d40ca0547e7c3725f90500f6cfb472719d63b23c08b6b8821a3b5caf5d5105",
       "file": "snapshots/docs--appearance--establish-business-details.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/favicon-in-search": {
       "title": "Define a favicon to show in search results",
       "hash": "5ff60239670ee41489204cfd04b6b701ea2b40ad1dffb3c1eaa63a5c66c835f0",
       "file": "snapshots/docs--appearance--favicon-in-search.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/favorites": {
       "title": "Help your readers find your site through favorites in Google Search",
       "hash": "7cbb50297ae286cb830cb356b026d04c6a2f6badcf60c0ed829b224d16ad07ff",
       "file": "snapshots/docs--appearance--favorites.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/featured-snippets": {
       "title": "Featured snippets and your website",
       "hash": "5a65b69c696037f7f2c42645d2c555ef3609cec323084a870dd507c06fd9a407",
       "file": "snapshots/docs--appearance--featured-snippets.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/flexible-sampling": {
       "title": "Flexible Sampling general guidance",
       "hash": "086bd70e67ce9c5c47be7061decb94274d1189ee9431f17ef12a7fe462b790c3",
       "file": "snapshots/docs--appearance--flexible-sampling.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/google-discover": {
       "title": "Discover and your website",
       "hash": "500734fce988a85b00af48eeb72e12e960e1cb689f98cd0637fa3271184ffecc",
       "file": "snapshots/docs--appearance--google-discover.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/google-images": {
       "title": "Google image SEO best practices",
       "hash": "ad0f37472abbacb9518f4f1fef0022829e628d99b66a222a19413c3f22af6d68",
       "file": "snapshots/docs--appearance--google-images.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/job-sites": {
       "title": "Job sites: aggregator carousel and refinement chip",
       "hash": "48fe7c79904479969468ba9db0879823bfe21101852a18d5bbb2146bbb87ec77",
       "file": "snapshots/docs--appearance--job-sites.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/overview-regional-differences": {
       "title": "Regional differences in Search experience",
       "hash": "5cbee92cc72cbe7648f054de2d885023e9037992386615f6bd3eb69e9f88536b",
       "file": "snapshots/docs--appearance--overview-regional-differences.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/package-tracking": {
       "title": "Package tracking Early Adopters Program",
       "hash": "cb33d9ea68bf501ba6ec0689f473a117adc908d6d81f62f2494672d3b93215af",
       "file": "snapshots/docs--appearance--package-tracking.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/page-experience": {
       "title": "Understanding page experience in Google Search results",
       "hash": "4108e1566917a92b5706cce0f4b1c1eecccb392cbc1f721a233c1d5ba87c3744",
       "file": "snapshots/docs--appearance--page-experience.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/places-sites": {
       "title": "Places sites: aggregator carousel and refinement chip",
       "hash": "ee33134e8811d5bd98cfdd26d611704b92d452cb5a2bfce22b9ab17f797bf736",
       "file": "snapshots/docs--appearance--places-sites.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/preferred-sources": {
       "title": "Help your readers find your site through preferred sources in Google Search",
       "hash": "0b67fa1d8d0d40ea0db8dbc2cbfcbfeea2e020788317e24ef31b9d404b180920",
       "file": "snapshots/docs--appearance--preferred-sources.md",
-      "checked": "2026-12-11",
+      "checked": "2026-12-28",
       "status": "gone"
     },
     "https://developers.google.com/search/docs/appearance/publication-dates": {
       "title": "Influence your byline dates in Google Search",
       "hash": "4d5192f09842d50382fd84fdda1adb44d83d95e1d48c0610c032c4a745122566",
       "file": "snapshots/docs--appearance--publication-dates.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/ranking-systems-guide": {
       "title": "A guide to Google Search ranking systems",
       "hash": "aeecd5d93a321dd9b1f24378936891acb9e306c014ed0d2fcafa7addd6358198",
       "file": "snapshots/docs--appearance--ranking-systems-guide.md",
-      "checked": "2026-12-11",
+      "checked": "2026-12-28",
       "status": "gone"
     },
     "https://developers.google.com/search/docs/appearance/reviews-system": {
       "title": "Google Search's reviews system and your website",
       "hash": "9e8fd13aa06142b6451617b1e1b13caa503704591bf90fd0e4b317f67c60509b",
       "file": "snapshots/docs--appearance--reviews-system.md",
-      "checked": "2026-12-11",
+      "checked": "2026-12-28",
       "status": "gone"
     },
     "https://developers.google.com/search/docs/appearance/search-profiles": {
       "title": "Add a Search profile badge to your website",
       "hash": "e6973b7556be34d7e39a5438b690946d9ca0c9416d1d804e03a31d2cc0a89998",
       "file": "snapshots/docs--appearance--search-profiles.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/site-names": {
       "title": "Provide a site name to Google Search",
       "hash": "cd38e8007836954c42d503592457d4f68ae40a3ceaa0bf06be58722a653ff97a",
       "file": "snapshots/docs--appearance--site-names.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/sitelinks": {
       "title": "Sitelinks",
       "hash": "9fa19eda14388d30c7fed5bd105c12b19e7572ffdf115f1f9b97b1240c43bb37",
       "file": "snapshots/docs--appearance--sitelinks.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/snippet": {
       "title": "Control your snippets in search results",
       "hash": "ec552a2c2dc56775f1301bdaf37a799387784515d8a75be3f5bd537537b596e7",
       "file": "snapshots/docs--appearance--snippet.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/south-africa-features": {
       "title": "South African badge and refinement chip in Google Search",
       "hash": "8d48ffca1dee353fc061baa5b6932e5e19deee6632e9b5bec9f81c4666f50b60",
       "file": "snapshots/docs--appearance--south-africa-features.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/spam-updates": {
       "title": "Google Search spam updates and your site",
       "hash": "21956ef01fa243843bc4ebacc329dc489043d39a1639f9eff3ad73fda62c089d",
       "file": "snapshots/docs--appearance--spam-updates.md",
-      "checked": "2026-12-11",
+      "checked": "2026-12-28",
       "status": "gone"
     },
     "https://developers.google.com/search/docs/appearance/structured-data": {
       "title": "Schema Markup Testing Tool",
       "hash": "b616d3e28bf1d7046d94dcef9d44efbd776efd0876d105db54f0301a64e6b33b",
       "file": "snapshots/docs--appearance--structured-data.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/article": {
       "title": "Article (`Article`, `NewsArticle`, `BlogPosting`) structured data",
       "hash": "bcb151f943e2373de9d248fb3807dd73968a54a3abb725f517ee749e297b334b",
       "file": "snapshots/docs--appearance--structured-data--article.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/book": {
       "title": "Book actions (`Book`) structured data",
       "hash": "6d8fcb0229699fd568071facdc0cd24a86d023267c61035e174715c4c7162699",
       "file": "snapshots/docs--appearance--structured-data--book.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb": {
       "title": "Breadcrumb (`BreadcrumbList`) structured data",
       "hash": "c9084a4d3320a6962f31bb182b35d93ac0d5a7caa3f9e8c7433f65e11809dc87",
       "file": "snapshots/docs--appearance--structured-data--breadcrumb.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/carousel": {
       "title": "Carousel (`ItemList`) structured data",
       "hash": "7af11ed530176af97c4b592c0d00aabc57f3bfc4597f7766eae803adabf9d0b2",
       "file": "snapshots/docs--appearance--structured-data--carousel.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/carousels-beta": {
       "title": "Structured data carousels (beta)",
       "hash": "564a408d65a8b8f5eaeb50ab8fe22624c7589367351eb4aa2a2876d28108cf79",
       "file": "snapshots/docs--appearance--structured-data--carousels-beta.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/course": {
       "title": "Course list (`Course`) structured data",
       "hash": "cb1545a0c68f3ba2c065fe03abc1269366165bf403d180d5be9769f2690c0e47",
       "file": "snapshots/docs--appearance--structured-data--course.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/dataset": {
       "title": "Dataset (`Dataset`, `DataCatalog`, `DataDownload`) structured data",
       "hash": "26f8ab1078762a8b890d56ab85a576023edfa04c9e5f60166d340e78eddf6086",
       "file": "snapshots/docs--appearance--structured-data--dataset.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/discussion-forum": {
       "title": "Discussion forum (`DiscussionForumPosting`) structured data",
       "hash": "ca21c92f4468caae468b4dad3b7b09d791321d4d6ea4c60ed23b36596188e715",
       "file": "snapshots/docs--appearance--structured-data--discussion-forum.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/education-qa": {
       "title": "Education Q&A (`Quiz`, `Question`, and `Answer`) structured data",
       "hash": "2099cfc6bf20e7f8fc60c41f5a47c143146c1ee3aaa7037e632d994042502c06",
       "file": "snapshots/docs--appearance--structured-data--education-qa.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/employer-rating": {
       "title": "Employer aggregate rating (`EmployerAggregateRating`) structured data",
       "hash": "0ac37615c44f6d1fe3eeacab56cd8c188690c1e7148f25fdb14666f2a3804ab0",
       "file": "snapshots/docs--appearance--structured-data--employer-rating.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/event": {
       "title": "Event (`Event`) structured data",
       "hash": "3fb7cafd84570ca85bfaf3d4c788f5f426bb50c7d738d3a5ede2fdbe6b2624d9",
       "file": "snapshots/docs--appearance--structured-data--event.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/factcheck": {
       "title": "Fact check (`ClaimReview`) structured data",
       "hash": "e6d327b9522f43e70a556c25453efd5db267e62ee9e47ceefbba5541bf1b00bc",
       "file": "snapshots/docs--appearance--structured-data--factcheck.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/generate-structured-data-with-javascript": {
       "title": "Generate structured data with JavaScript",
       "hash": "9353746bb8f3cba5d8e28afd5d3fd096e9d54b64682bd13a351a925be0124111",
       "file": "snapshots/docs--appearance--structured-data--generate-structured-data-with-javascript.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/image-license-metadata": {
       "title": "Image metadata in Google Images",
       "hash": "30c95b045630212e233d076e57d156909ee5c7059263f2be7afee3f4eca6d175",
       "file": "snapshots/docs--appearance--structured-data--image-license-metadata.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data": {
       "title": "Introduction to structured data markup in Google Search",
       "hash": "6ed6b7ac4e14c036e7e42d00963acbb482697377fcb0550c6489f85109ac079f",
       "file": "snapshots/docs--appearance--structured-data--intro-structured-data.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/job-posting": {
       "title": "Job posting (`JobPosting`) structured data for Job Search",
       "hash": "a70df38a0e7f5ae894ebf4da4b248727e6cb3393f32116d160a8ee966be8c2d5",
       "file": "snapshots/docs--appearance--structured-data--job-posting.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/local-business": {
       "title": "Local business (`LocalBusiness`) structured data",
       "hash": "7d709955c50b41466c973cf14085c874ee2501ffc8e06cfbb0c57dcffc506ef8",
       "file": "snapshots/docs--appearance--structured-data--local-business.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/loyalty-program": {
       "title": "Loyalty program (`MemberProgram`) structured data",
       "hash": "636cab46ff5abe3076b5414a8bc679d01756e54dd759304b701f597ebaba4ab0",
       "file": "snapshots/docs--appearance--structured-data--loyalty-program.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/math-solvers": {
       "title": "Math solver (`MathSolver`) structured data",
       "hash": "512c6d082aa852b7c2245a56cfc5d0ace67aa35dca0cf2f0f5b3afc5c9cc4a21",
       "file": "snapshots/docs--appearance--structured-data--math-solvers.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing": {
       "title": "Merchant listing (`Product`, `Offer`) structured data",
       "hash": "068f8214238dcd3e71e979b1b4f24f4059eb4dd4ca4c9df3b7fbc94a8c5ccc56",
       "file": "snapshots/docs--appearance--structured-data--merchant-listing.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/movie": {
       "title": "Movie carousel (`Movie`) structured data",
       "hash": "4bfebfcf96382b2d8eda02e7a7e0bc31b06509d5cace3fae5b0c7916efc694d9",
       "file": "snapshots/docs--appearance--structured-data--movie.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/organization": {
       "title": "Organization (`Organization`) structured data",
       "hash": "ab10ce24392eac3c5b8b1b9554c52bf3212d65b5cc4ba669601fc922ef91f374",
       "file": "snapshots/docs--appearance--structured-data--organization.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/paywalled-content": {
       "title": "Structured data for subscription and paywalled content (`CreativeWork`)",
       "hash": "309b2090a0865c410a554a4da06961cce58c27939ccae82246b455a9f15ae640",
       "file": "snapshots/docs--appearance--structured-data--paywalled-content.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/product": {
       "title": "Introduction to `Product` structured data",
       "hash": "80b1d774dd501036cf99f320d1da004a2fa557ff3b48c4dd9af030cf1fb462e7",
       "file": "snapshots/docs--appearance--structured-data--product.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/product-snippet": {
       "title": "Product snippet (`Product`, `Review`, `Offer`) structured data",
       "hash": "e2d692650a3d090d698c5715aa5cfe6faa8b04b617112b4dbe40b56e7996b01b",
       "file": "snapshots/docs--appearance--structured-data--product-snippet.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/product-variants": {
       "title": "Product variant structured data (`ProductGroup`, `Product`)",
       "hash": "11bed3fb7f75e72e293b399e4a5d013b602651fc7f26e1171dc816296c88094c",
       "file": "snapshots/docs--appearance--structured-data--product-variants.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/profile-page": {
       "title": "Profile page (`ProfilePage`) structured data",
       "hash": "3f7f103b2ebd1f51db07f6cda96306bcc80f5340cf72c919ab1a17ff7658d4d6",
       "file": "snapshots/docs--appearance--structured-data--profile-page.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/appearance/structured-data/qapage": {
       "title": "Q&A (`QAPage`) structured data",
@@ -785,7 +785,7 @@
       "title": "Optimizing your website for generative AI features on Google Search",
       "hash": "456d72af6157542fdedd9e1b14c1d6273cea2f33db7d742283ea646df4e9d615",
       "file": "snapshots/docs--fundamentals--ai-optimization-guide.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/fundamentals/creating-helpful-content": {
       "title": "Creating helpful, reliable, people-first content",
@@ -959,7 +959,7 @@
       "title": "Google Search's core updates and your website",
       "hash": "f756cbb76f52442fbc4ce5f4e708eea3ed4a6476197fada40845a1e002d08744",
       "file": "snapshots/docs--ranking--core-updates.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/ranking/principles-for-ranking-results": {
       "title": "Our principles for ranking results",
@@ -971,19 +971,19 @@
       "title": "A guide to Google Search ranking systems",
       "hash": "85ae479f4cc9ac9fea0ea5ec8928788009e5f19f3b9f4fcc7ef6619474eb1398",
       "file": "snapshots/docs--ranking--ranking-systems-guide.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/ranking/reviews-system": {
       "title": "Google Search's reviews system and your website",
       "hash": "32b76c3818df97bfe8c2937917dfff78a7602e2b3e22853133172570b62acb87",
       "file": "snapshots/docs--ranking--reviews-system.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/ranking/spam-updates": {
       "title": "Google Search spam updates and your site",
       "hash": "03aeadd7a61c644995434e313a5990f961d59f9e1b95cdd1bd3f8ac7ae102682",
       "file": "snapshots/docs--ranking--spam-updates.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     },
     "https://developers.google.com/search/docs/ranking/stay-informed": {
       "title": "How to stay informed on Google Search ranking updates",
@@ -1089,9 +1089,9 @@
     },
     "https://developers.google.com/search/updates": {
       "title": "Latest documentation updates",
-      "hash": "6cacb5ef91b3633a03488bc45ccd79143409b92a9c84601a52c7e671380f916b",
+      "hash": "036a0988ebac394f2e93471d1a71b7b3a42982c7279172cafbca6b2fbbd55536",
       "file": "snapshots/updates.md",
-      "checked": "2026-12-11"
+      "checked": "2026-12-28"
     }
   },
   "unreviewed": {},

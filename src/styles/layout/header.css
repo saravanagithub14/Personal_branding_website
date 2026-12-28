@@ -35,20 +35,19 @@
 .brand-name { font-family: var(--font-head); font-size: 1.3rem; color: var(--sumi); }
 .brand-person { font-size: 0.82rem; letter-spacing: 0.06em; color: var(--text); }
 
-/* Hanko seal (decorative, aria-hidden in the markup) */
-.seal {
-  display: inline-grid;
-  place-items: center;
-  flex: none;
-  width: 40px;
-  height: 40px;
-  background: var(--seal);
-  color: var(--washi);
-  border-radius: 4px;
-  transform: rotate(-3deg);
-  font-family: var(--font-head);
-  font-size: 24px;
-  line-height: 1;
+/* Paper crane logo (docs/logo-guide.png). Never recolour, stretch or fade it. */
+.brand-logo { display: block; flex: none; width: 57px; height: 40px; }
+@media (max-width: 479px) {                 /* phones: make room for the Menu button */
+  .header-inner { gap: 12px; }
+  .brand { gap: 8px; }
+  .brand-logo { width: 46px; height: 32px; }
+  .brand-name { font-size: 1.12rem; }
+  .brand-person { font-size: 0.74rem; letter-spacing: 0.02em; }
+  .nav-toggle { padding: 8px 10px; }
+}
+@media (max-width: 379px) {                 /* small phones: icon-only button, "Menu" stays for screen readers */
+  .nav-toggle { gap: 0; }
+  .nav-toggle-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
 
 .site-nav ul {

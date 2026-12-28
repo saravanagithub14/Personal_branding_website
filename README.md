@@ -38,7 +38,7 @@ src/                          The parts you edit that feed every page
 tools/                        build.py (site), icons.py (icons), seo_docs.py (Google docs check)
 mcp_server/                   lets AI assistants read the site
 seo-docs/                     copies of Google's SEO docs, and the checklist
-docs/                         the Orizuru design spec and icon credits
+docs/                         the design spec, the logo guide and icon credits
 .github/                      puts site/ online when main changes
 CLAUDE.md                     facts, page copy and rules for Claude Code
 ```

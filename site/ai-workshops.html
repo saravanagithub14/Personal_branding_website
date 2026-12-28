@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hina+Mincho&family=Noto+Sans+JP:wght@400;500;700&display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css?v=fa516b43">
+  <link rel="stylesheet" href="assets/css/styles.css?v=7a14a154">
   <script src="assets/js/main.js?v=5f831908" defer></script>
   <!-- /shared:head -->
 
@@ -63,10 +63,10 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html"><span class="seal" lang="ja" aria-hidden="true">鶴</span><span class="brand-text"><span class="brand-name">Orizuru <span lang="ja">折り鶴</span></span><span class="brand-person">Saravana Perumal R</span></span></a>
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/img/logo.svg" width="57" height="40" alt=""><span class="brand-text"><span class="brand-name">Saravana Perumal R</span><span class="brand-person">Your neighbourhood AI mentor</span></span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <svg class="ico ico-menu nav-ico-open" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 18H4v-2h16zm0-5H4v-2h16zm0-5H4V6h16z"/></svg><svg class="ico ico-x nav-ico-close" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7 19H5v-2h2zm12 0h-2v-2h2zM9 15v2H7v-2zm8 2h-2v-2h2zm-6-2H9v-2h2zm4 0h-2v-2h2zm-2-2h-2v-2h2zm-2-2H9V9h2zm4 0h-2V9h2zM9 9H7V7h2zm8 0h-2V7h2zM7 7H5V5h2zm12 0h-2V5h2z"/></svg>
-        Menu
+        <span class="nav-toggle-text">Menu</span>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul>
@@ -114,10 +114,7 @@
           </div>
         </div>
         <div class="hero-media">
-          <!-- IMAGE (hero, no lazy-load): <img class="photo photo--portrait" src="assets/img/ai-workshop-kerala.webp" width="800" height="1000" alt="Saravana Perumal R, AI trainer in Kerala, teaching a generative AI workshop" fetchpriority="high"> -->
-          <div class="img-slot img-slot--portrait" aria-hidden="true"><svg class="ico ico-camera img-slot-ico ico-48" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 5h4v2H4zm4-2h8v2H8zm8 2h4v2h-4zM2 7h2v12H2zm2 12h16v2H4zM20 7h2v12h-2zM10 8h4v2h-4zm0 6h4v2h-4zm-2-4h2v4H8zm6 0h2v4h-2z"/></svg>
-            <p class="img-slot-label">Photo: Saravana leading a college workshop<small>ai-workshop-kerala.webp · 4:5</small></p>
-          </div>
+          <img class="photo photo--portrait" src="assets/img/photos/ai-workshop-college-lab.webp" width="800" height="1000" alt="Saravana Perumal R, AI workshop trainer, speaking to a full college computer lab" fetchpriority="high" decoding="async">
         </div>
       </div>
     </section>
@@ -224,10 +221,7 @@
             <li>Building Agentic AI Systems</li>
           </ul>
         </div>
-        <!-- IMAGE: <img class="photo photo--landscape" src="assets/img/students-building-chatbot.webp" width="900" height="600" alt="Students building a chatbot during an AI workshop in Kerala" loading="lazy"> -->
-        <div class="img-slot img-slot--landscape reveal" aria-hidden="true"><svg class="ico ico-camera img-slot-ico ico-48" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 5h4v2H4zm4-2h8v2H8zm8 2h4v2h-4zM2 7h2v12H2zm2 12h16v2H4zM20 7h2v12h-2zM10 8h4v2h-4zm0 6h4v2h-4zm-2-4h2v4H8zm6 0h2v4h-2z"/></svg>
-          <p class="img-slot-label">Photo: students building during a workshop<small>students-building-chatbot.webp · 3:2</small></p>
-        </div>
+        <img class="photo photo--landscape reveal" src="assets/img/photos/guiding-students-building.webp" width="900" height="600" alt="Saravana Perumal R guiding students as they work on laptops during a workshop" loading="lazy" decoding="async">
       </div>
     </section>
 
@@ -254,6 +248,18 @@
       </div>
     </section>
 
+    <section class="section" aria-labelledby="day-title" style="padding-top:0">
+      <div class="container">
+        <div class="section-head story-text reveal">
+          <span class="eyebrow">One workshop, start to finish</span>
+          <h2 id="day-title">The day 30 students became 60</h2>
+          <p>I went to SNGCE in Kolenchery, near Kochi, to teach fourth-year B.Tech computer science students. I&rsquo;d been told to expect 30. It became 60. By the time I arrived, the faculty had joined too, and they were taking notes.</p>
+          <p>The first 15 minutes were chaos. Then, slowly, they understood I&rsquo;m not a conventional teacher. I showed them how ChatGPT works, and then we built a small version of it: a chatbot running on Groq. After that, we built a RAG chatbot that answers from documents.</p>
+          <p>One comment stayed with me. They&rsquo;d never known how ChatGPT works, they said, and now it felt good. That&rsquo;s what three hours can do.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="section" aria-labelledby="venues-title" style="padding-top:0">
       <div class="container">
         <div class="section-head reveal">
@@ -276,11 +282,10 @@
           <span class="eyebrow">In the room</span>
           <h2 id="gallery-title">Photos from workshops</h2>
         </div>
-        <!-- IMAGES: replace each div with <img class="photo photo--landscape" ... loading="lazy"> -->
         <div class="gallery reveal">
-          <div class="img-slot img-slot--landscape" aria-hidden="true"><svg class="ico ico-camera img-slot-ico ico-48" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 5h4v2H4zm4-2h8v2H8zm8 2h4v2h-4zM2 7h2v12H2zm2 12h16v2H4zM20 7h2v12h-2zM10 8h4v2h-4zm0 6h4v2h-4zm-2-4h2v4H8zm6 0h2v4h-2z"/></svg><p class="img-slot-label">Photo: full workshop room<small>3:2</small></p></div>
-          <div class="img-slot img-slot--landscape" aria-hidden="true"><svg class="ico ico-camera img-slot-ico ico-48" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 5h4v2H4zm4-2h8v2H8zm8 2h4v2h-4zM2 7h2v12H2zm2 12h16v2H4zM20 7h2v12h-2zM10 8h4v2h-4zm0 6h4v2h-4zm-2-4h2v4H8zm6 0h2v4h-2z"/></svg><p class="img-slot-label">Photo: hands-on exercise<small>3:2</small></p></div>
-          <div class="img-slot img-slot--landscape" aria-hidden="true"><svg class="ico ico-camera img-slot-ico ico-48" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 5h4v2H4zm4-2h8v2H8zm8 2h4v2h-4zM2 7h2v12H2zm2 12h16v2H4zM20 7h2v12h-2zM10 8h4v2h-4zm0 6h4v2h-4zm-2-4h2v4H8zm6 0h2v4h-2z"/></svg><p class="img-slot-label">Photo: faculty session<small>3:2</small></p></div>
+          <img class="photo photo--landscape" src="assets/img/photos/students-hands-up.webp" width="900" height="600" alt="Students raising their hands during one of Saravana Perumal R's workshops" loading="lazy" decoding="async">
+          <img class="photo photo--landscape" src="assets/img/photos/hands-on-keyboard-help.webp" width="900" height="600" alt="Saravana Perumal R helping a student at the keyboard" loading="lazy" decoding="async">
+          <img class="photo photo--landscape" src="assets/img/photos/teaching-facing-the-class.webp" width="900" height="600" alt="Saravana Perumal R talking to a class of students at their computers" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -319,7 +324,7 @@
           </details>
           <details class="faq-item">
             <summary><h3>Can students who don't code take part?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
-            <div class="faq-answer"><p>Yes. In the generative AI workshop a commerce student can sit next to an engineering student, and both will have something to show by the end.</p></div>
+            <div class="faq-answer"><p>Yes. AI isn&rsquo;t just for IT people. In the generative AI workshop a commerce student can sit next to an engineering student, and both will have something to show by the end.</p></div>
           </details>
           <details class="faq-item">
             <summary><h3>Which workshop should we choose first?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
@@ -399,7 +404,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <p class="footer-brand"><span class="seal" lang="ja" aria-hidden="true">鶴</span><span>Orizuru <span lang="ja">折り鶴</span></span></p>
+          <p class="footer-brand"><img class="footer-logo" src="assets/img/logo-badge.svg" width="48" height="48" alt="" loading="lazy"><span>Saravana Perumal R</span></p>
           <address style="font-style:normal">
             <p>Saravana Perumal R, AI trainer and mentor, Trivandrum (Thiruvananthapuram), Kerala, India. Available in person across Kerala and online across India.</p>
           </address>
@@ -441,7 +446,7 @@
           </ul>
         </div>
       </div>
-      <p class="footer-base">&copy; <span data-year>2026</span> Orizuru (<span lang="ja">折り鶴</span>) · Saravana Perumal R</p>
+      <p class="footer-base">&copy; <span data-year>2026</span> Saravana Perumal R</p>
     </div>
   </footer>
   <a class="wa-float" href="https://wa.me/917012753018?text=Hi%20Saravana%2C%20I%27d%20like%20to%20know%20more%20about%20your%20AI%20training." target="_blank" rel="noopener" aria-label="Message Saravana on WhatsApp"><svg class="ico ico-whatsapp" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 20h14v2H2V6h2zm16 0h-2v-2h2zm-9-9H9v2h2v2h2v-2h4v5h-7v-1H9v-2H7v-1H6V7h5zm11 7h-2V6h2zM6 6H4V4h2zm14 0h-2V4h2zm-2-2H6V2h12z"/></svg><span class="wa-float-label">WhatsApp</span></a>

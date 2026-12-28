@@ -67,6 +67,7 @@
   border-radius: var(--radius) var(--radius) 0 0;
 }
 .service .img-slot { border-width: 0 0 1.5px; }
+.service .photo { max-width: none; }          /* bleed to the card edges: img has max-width 100% by default */
 .service-link {
   display: inline-flex;
   align-items: center;

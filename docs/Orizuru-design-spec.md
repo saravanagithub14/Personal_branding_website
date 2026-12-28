@@ -1,5 +1,7 @@
 # D26 Orizuru: Design Spec
 
+> **Note (Dec 2026):** the name Orizuru is no longer used on the site, and the hanko seal is gone. The logo is now the black-and-white paper crane in `docs/logo-guide.png`. The colours, type and layout rules below still apply. Where this file and CLAUDE.md differ, CLAUDE.md wins.
+
 Design brief for the Saravana Perumal R portfolio, direction **D26 (Orizuru, Jar Sunshine Bright, Hina Mincho)**. Hand this to whoever builds the site. It describes the look, the tokens, the page structure and the rules. The content facts come from the project CLAUDE.md, not from this file.
 
 ## 1. Concept

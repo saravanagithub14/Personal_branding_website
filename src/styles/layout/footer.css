@@ -28,6 +28,7 @@
   color: var(--washi);
   margin: 0 0 0.8rem;
 }
+.footer-logo { display: block; flex: none; width: 48px; height: 48px; }
 
 .footer-label {
   font-variant: small-caps;
