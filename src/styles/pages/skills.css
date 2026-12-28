@@ -53,6 +53,8 @@
   white-space: nowrap;
 }
 
+.skill-plain { max-width: 72ch; margin: 0 0 16px; }
+
 .skill-tiles {
   list-style: none;
   margin: 0;

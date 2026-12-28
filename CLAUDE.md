@@ -69,6 +69,21 @@ Colleges where he has conducted workshops, with the full official names he confi
 
 Don't state whether a workshop was online or in person, or give dates or numbers, unless Saravana confirms them. Blackbox Learning and an institution in Kalliyoor were in his list too, but he chose to leave them off.
 
+### Workshop facts (confirmed by Saravana, Dec 2026)
+
+- A workshop is three hours. 1,000 people have benefited from his workshops.
+- People go home with a list of projects, the confidence to build AI projects, and strong self-learning skills.
+- What companies get from corporate training: well-trained people who confidently keep learning to build with AI on their own.
+- Workshops he has run (from his Django portfolio): AI Workflow for Business Development; Introduction to Generative AI (technical and non-technical groups); YOLO & Computer Vision, Hands-On (people built, trained and evaluated their own models). Talks: AI & the Future of Jobs; How to Embrace AI: A Practical Guide; Building Agentic AI Systems.
+
+### Project details (from his Django portfolio, used on projects.html)
+
+- RAG: document Q&A (Llama 3 via Groq, ChromaDB, LangChain); PDF chatbot with memory (Streamlit); Pinecone hybrid search (Reciprocal Rank Fusion); AstraDB PDF query.
+- Agents and SQL: search engine app where a LangChain agent chooses its tools; chat with a SQL database (LangChain SQL toolkit, Streamlit).
+- Fine-tuning: Google Gemma, Lamini, LoRA, QLoRA. AWS: Bedrock document Q&A, Lambda blog generator.
+- Vision: brain tumour detection from MRI (2024, CNN, transfer learning, TensorFlow; for places short of neurosurgeons); construction site detection of buildings, equipment and workers (YOLO, TensorFlow, Pictor-v2 data).
+- Smaller: Ollama offline chatbots, web page and YouTube summariser, CodeLlama code assistant, tweet sentiment (13,870 tweets, TF-IDF, SVM).
+
 ### Skills and technologies (confirmed: Saravana's own list, used on skills.html)
 
 Focus areas: LLMs & Agentic AI (focus of current work), Data Science & ML (since 2023), Deep Learning (research applications), AI Deployment (full-stack integration), Teaching & Mentoring (100+ learners since 2024; added to the top row at Saravana's request).
@@ -91,8 +106,9 @@ Saravana asked Claude to "write more from your side". The following copy was wri
 - index.html layout: in Nov 2026 Saravana cut the homepage to four parts. In Dec 2026, for SEO, Saravana asked for four more. The order now is: hero, trust strip, "How can I help you?", "AI training in Kerala, and online across India" (#where), "I build AI, so I can show you how it works" (#projects), "From a biology lab to AI" (#my-path), "Thoughts I hear every day", "Three steps to get started" (#how-it-works). There is no contact band on the homepage. Don't add or remove sections unless asked. Don't claim he has taught kids or senior citizens unless he confirms it.
 - index.html "Thoughts I hear every day, and my answers" section (#pain-points): built from Saravana's own list of learner pain points and his ranked table (Nov 2026). Tone rule from Saravana: don't scare people; present each pain point as a common thought, followed by "My answer". Saravana later asked for only the top five (Nov 2026), so the section shows ranks 1 to 5 of his table: overwhelm, mediocre prompting results, tutorial hell, tool fragmentation, and weak fundamentals. The other pain points were removed; don't add them back unless he asks. A sixth thought, added at Saravana's request, follows the ranked five: "I don't have a tech background. Will I be able to learn AI?" They are shown as six animated blobs (Nov 2026, Saravana's request): slowly morphing, floating shapes with only the question on the front; the answer crossfades in on hover, keyboard focus, or a tap (main.js toggles `.is-open`). Answers stay in the page for screen readers, and the motion stops for visitors who ask for reduced motion. The wording of the thoughts and answers is Claude's; every answer is built from facts and copy in this file. Keep any new answer to that standard.
 - index.html "How can I help you?" section (#how-i-help), the homepage's second section, in a two-column staggered card layout Saravana asked for (Nov 2026): card titles and one-line descriptions for mentoring, workshops, corporate training, generative AI and agentic AI, plus an "...and more!" card. Built from the service copy in this file. It replaced the older "How you can work with me" cards and keeps the homepage's "AI trainer in Kerala" link (SEO task 5).
-- skills.html: the page intro and the one-line summary under each skill group heading.
-- publications.html: the page intro only. The publications themselves (titles, authors, venues, summaries, topics, DOIs) are Saravana's own. The "5+ years research" stat comes from his portfolio template. A "Professional achievements" section was removed at Saravana's request (Nov 2026); don't add it back unless he asks.
+- skills.html: the page intro, the one-line summary under each skill group heading, the "In plain words" line above each group's tiles, and the "Do you need to learn all this?" section.
+- ai-workshops.html, ai-mentor.html, corporate-ai-training.html, services.html, projects.html and blog.html (rewritten Dec 2026): all the body copy. The service pages used to repeat the landing page; each now says something only it says. Don't copy sentences between pages, and keep the FAQs different on each.
+- publications.html: the page intro, the "What they're about" cards and the closing "What a lab teaches you about AI" lines. The publications themselves (titles, authors, venues, summaries, topics, DOIs) are Saravana's own. The "6 years research" stat is Nov 2017 to Nov 2023. A "Professional achievements" section was removed at Saravana's request (Nov 2026); don't add it back unless he asks.
 - experience.html#education: the three "How it shapes my teaching" points; the "Why it matters for you" line on the Diploma; the plain-words explanation of the dissertation and the bioinformatics line on the MSc; the longer BSc line; the UGC-NET and AEMB explanations; the extra line on the Languages card.
 - about.html (Dec 2026, Saravana asked for as many sections as possible for SEO): the sections "at a glance", "What I worked on as a researcher", "What I build as a Gen AI engineer", "What the lab taught me about using AI", "How I teach AI to people who aren't technical", "In person across Kerala", "Which of these sounds like you?", "Why the site is called Orizuru" and "Questions people ask about me", plus the `ProfilePage` and breadcrumb JSON-LD. Each says something the other pages don't. Keep it that way: no repeated sections made only for search. Its FAQ has no `data-faq-item` attributes on purpose, so it doesn't create `FAQPage` markup.
 - Page H1s, section headings and short connecting lines on about.html, experience.html, services.html, projects.html, blog.html, contact.html and the three service landing pages.
@@ -101,7 +117,7 @@ Saravana asked Claude to "write more from your side". The following copy was wri
 
 - 18 personal AI projects: RAG chatbots (ChromaDB, Pinecone, AstraDB, FAISS), LangChain agents, text to SQL, LoRA/QLoRA fine-tuning, AWS Bedrock and Lambda apps, YOLO and CNN computer vision (including brain tumour detection from MRI).
 - Languages: English, Malayalam, Tamil, Hindi.
-- Trained and mentored 100+ students and professionals (confirmed by Saravana; do not state a higher number).
+- Trained and mentored 100+ students and professionals (confirmed by Saravana). The 1,000 figure is for workshops only; Saravana chose to keep 100+ everywhere else (Dec 2026).
 - In-person cities: Trivandrum, Kochi and Ernakulam, Kollam, Alappuzha, Thrissur, Kozhikode. Other places in Kerala on request. Online across India.
 - Pricing: do not publish prices. "Contact me for a quote".
 - Profiles for schema `sameAs`: linkedin.com/in/saravana-perumal-r-04b368288, github.com/saravanagithub14, medium.com/@mynamesaravanaperumal, instagram.com/prof_ds_.
@@ -110,13 +126,13 @@ Saravana asked Claude to "write more from your side". The following copy was wri
 
 1. ~~One email and one base city.~~ Resolved: email is saravanaperumalr14@gmail.com, base city Trivandrum. Use this set everywhere, including schema and footer. Do not display any phone number on the site (Saravana's request): no phone line, no `telephone` in schema, and the WhatsApp number is never shown as text. WhatsApp is reached only through wa.me buttons labelled "Message on WhatsApp".
 2. Named clients or institutions he may mention. Partly resolved: four colleges where he has run workshops are confirmed (see "Workshop colleges" under the facts). Ask before naming any company or other institution.
-3. Two or three concrete outcomes from past training.
-4. Testimonials (name, role, one or two lines). Needed for the homepage crane jar: each real review goes in `<template id="crane-notes">` in index.html as `<blockquote data-name="…" data-role="…"><p>…</p></blockquote>`. Never invent one; until real reviews arrive every crane shows an "on their way" note.
-5. Typical workshop length, group size, and what participants receive afterwards.
+3. Two or three concrete outcomes from past training. Partly resolved: see "Workshop facts". A named example or a number is still missing.
+4. ~~Testimonials.~~ Resolved (Dec 2026): nine real student notes are in the homepage crane jar (`<template id="crane-notes">` in index.html, one per crane) and four more are on ai-workshops.html and two on ai-mentor.html. Corporate training has none, because no review from a company exists yet. They come from `Reviews from My Students.md`, which is private and which Git ignores. Quote word for word, mark cuts with "[…]", and never invent one. Names are left out until each student agrees to be named. Don't add `Review` or rating markup: Google doesn't show stars for reviews a site publishes about itself.
+5. Typical workshop group size. (Length and what people take home are resolved: see "Workshop facts".)
 6. His signature session topic.
 7. Real photos of him teaching (needed for hero image and alt text).
 8. ~~The live domain.~~ Resolved (Dec 2026): `saravanar.in`. All addresses use `https://www.saravanar.in`, because the domain already sends visitors to the www version.
-9. Research span. The dated research roles run Nov 2017 to Nov 2023 (about six years), but the page copy says "about seven years in research". Confirm which figure to use before changing the copy.
+9. ~~Research span.~~ Resolved (Dec 2026): "about six years", from the dated roles (Nov 2017 to Nov 2023).
 10. ~~Titles and links for the publications.~~ Resolved: Saravana supplied all five (see "Publications" under the facts).
 11. Whether to also run the docs check on a schedule (Windows Task Scheduler or a GitHub Action), on top of the session hook.
 
@@ -190,7 +206,7 @@ Trust line: Gen AI Engineer at Blackbox Learning · 100+ learners trained and me
 
 **Why a biologist makes a good AI trainer**
 
-I spent about seven years in research, at IISER Thiruvananthapuram, ICAR's Central Institute of Brackishwater Aquaculture in Chennai, and Sree Chitra Tirunal Institute (SCTIMST), where I worked for over four years as a Senior Research Fellow. I've published two book chapters and three research articles. I qualified the UGC-NET for Assistant Professor in Life Sciences in 2019.
+I spent about six years in research, at IISER Thiruvananthapuram, ICAR's Central Institute of Brackishwater Aquaculture in Chennai, and Sree Chitra Tirunal Institute (SCTIMST), where I worked for over four years as a Senior Research Fellow. I've published two book chapters and three research articles. I qualified the UGC-NET for Assistant Professor in Life Sciences in 2019.
 
 In 2023 I moved into data science, then into generative AI. I learned it the hard way: reading, building, breaking things, rebuilding. That's why I teach it the way I do. I explain one idea at a time, I show it working, and I make sure you build something yourself before the session ends.
 

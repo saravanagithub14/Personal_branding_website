@@ -2,7 +2,7 @@
 
 .pubs-stats {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
   margin: 0 0 clamp(32px, 4vw, 48px);
 }
@@ -14,6 +14,7 @@
   border-top: 3px solid var(--band);
   border-radius: var(--radius);
 }
+@media (max-width: 559px) { .pubs-stats { gap: 8px; } .pubs-stats > div { padding: 14px 10px; } .pubs-stats dd { letter-spacing: 0.04em; } }
 .pubs-stats dt {
   font-family: var(--font-head);
   font-weight: 800;

@@ -1,0 +1,19 @@
+/* ---------- Quotes from students ---------- */
+
+.quotes { display: grid; gap: 20px; }
+@media (min-width: 860px) { .quotes { grid-template-columns: 1fr 1fr; } }
+.quote {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: clamp(22px, 3vw, 32px);
+  background: var(--washi-deep);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--crane);
+  border-radius: var(--radius);
+}
+.quote blockquote { margin: 0 0 18px; }
+.quote blockquote p { margin: 0; }
+.quote blockquote p::before { content: "\201C"; }
+.quote blockquote p::after { content: "\201D"; }
+.quote figcaption { margin-top: auto; font-size: 0.98rem; font-weight: 700; color: var(--band); }

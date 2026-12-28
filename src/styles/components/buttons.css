@@ -29,6 +29,7 @@
 .btn--ghost:hover { background: var(--band-wash); }
 
 .btn--light { background: var(--washi); color: var(--band); border-color: var(--washi); }
+.section--dark .btn--light { color: var(--band); }   /* beats the dark band's link colour */
 .cta .btn--light { background: var(--sun); color: var(--sumi); border-color: var(--sun); }
 .cta .btn--light:hover { background: var(--washi); border-color: var(--washi); }
 .btn--light:hover { background: #FFFFFF; border-color: #FFFFFF; }

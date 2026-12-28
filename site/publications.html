@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hina+Mincho&family=Noto+Sans+JP:wght@400;500;700&display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css?v=d57e2700">
+  <link rel="stylesheet" href="assets/css/styles.css?v=fa516b43">
   <script src="assets/js/main.js?v=5f831908" defer></script>
   <!-- /shared:head -->
 </head>
@@ -69,7 +69,7 @@
       <div class="container">
         <span class="eyebrow">Publications</span>
         <h1 id="hero-title">Publications</h1>
-        <p class="hero-lede">Book chapters and research articles from my years in life sciences research.</p>
+        <p class="hero-lede">From about six years in life sciences labs. Titles like these can be hard going, so the plain version comes first.</p>
       </div>
     </section>
 
@@ -78,10 +78,29 @@
         <dl class="pubs-stats reveal">
           <div><dt>2</dt><dd>Book chapters</dd></div>
           <div><dt>3</dt><dd>Research articles</dd></div>
-          <div><dt>5+</dt><dd>Years research</dd></div>
+          <div><dt>6</dt><dd>Years research</dd></div>
         </dl>
 
-        <h2 id="pubs-title" class="pubs-heading">Publications</h2>
+        <h2 id="plain-title" class="pubs-heading">What they're about</h2>
+        <ul class="info-cards info-cards--three">
+          <li class="info-card reveal">
+            <span class="qual-icon"><svg class="ico ico-hospital" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M4 2h16v2H4zm0 18h16v2H4zM2 4h2v16H2zm18 0h2v16h-2zM7 11h10v2H7z"/><path d="M11 17V7h2v10z"/></g></svg></span>
+            <h3>Better covers for wounds</h3>
+            <p>A wound needs a good cover while it heals. One paper is about a dressing made of two layers, the other about a gel with a plant compound that fights germs.</p>
+          </li>
+          <li class="info-card reveal">
+            <span class="qual-icon"><svg class="ico ico-flask-conical" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 6h8v2H8zm0-4h8v2H8zm0 6h2v2H8zm6 0h2v2h-2zM6 20h12v2H6zm-2-8h2v8H4zm14 0h2v8h-2zM6 10h2v2H6zm10 0h2v2h-2zM6 4h2v2H6zm10 0h2v2h-2z"/></svg></span>
+            <h3>Very, very small silver</h3>
+            <p>Silver is bad news for bacteria. This paper makes silver particles about 19 nanometres wide, thousands of times thinner than a hair, in a cleaner way.</p>
+          </li>
+          <li class="info-card reveal">
+            <span class="qual-icon"><svg class="ico ico-dna" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 0h2v2h-2zM18 0h2v2h-2zM4 2h16v2h-16zM6 4h2v2h-2zM16 4h2v2h-2zM8 6h2v2h-2zM14 6h2v2h-2zM10 8h4v2h-4zM8 10h2v2h-2zM14 10h2v2h-2zM6 12h2v2h-2zM16 12h2v2h-2zM4 14h16v2h-16zM4 16h2v2h-2zM18 16h2v2h-2zM6 18h2v2h-2zM16 18h2v2h-2zM8 20h2v2h-2zM14 20h2v2h-2zM10 22h4v2h-4z"/></svg></span>
+            <h3>Bone and stem cells</h3>
+            <p>Two book chapters. One looks at new ways of growing bone. The other is about two kinds of protein that help tell stem cells what to do.</p>
+          </li>
+        </ul>
+
+        <h2 id="pubs-title" class="pubs-heading" style="margin-top:clamp(40px,5vw,64px)">The papers and chapters</h2>
 
         <div class="pubs-list">
           <article class="pubs-card reveal">
@@ -146,6 +165,16 @@
           </article>
           <!-- To add a publication, copy a card above (newest first). Use file-text for a journal article,
                book-open for a book chapter. Then run: python tools/icons.py render -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="now-title" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">What came next</span>
+          <h2 id="now-title">What a lab teaches you about AI</h2>
+          <p>More than I expected. Change one thing at a time, and ask where the answer came from. I still teach that way, and <a href="about.html#lab-lessons">I've written down how</a>.</p>
         </div>
       </div>
     </section>

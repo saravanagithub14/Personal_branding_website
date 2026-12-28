@@ -552,6 +552,7 @@ svg.ico.ico-48 { font-size: 48px; }
 .btn--ghost:hover { background: var(--band-wash); }
 
 .btn--light { background: var(--washi); color: var(--band); border-color: var(--washi); }
+.section--dark .btn--light { color: var(--band); }   /* beats the dark band's link colour */
 .cta .btn--light { background: var(--sun); color: var(--sumi); border-color: var(--sun); }
 .cta .btn--light:hover { background: var(--washi); border-color: var(--washi); }
 .btn--light:hover { background: #FFFFFF; border-color: #FFFFFF; }
@@ -811,6 +812,28 @@ svg.ico.ico-48 { font-size: 48px; }
 }
 
 .facts--single { grid-template-columns: 1fr; }   /* one column, for narrow spaces */
+
+/* ========== components/quotes.css ========== */
+
+/* ---------- Quotes from students ---------- */
+
+.quotes { display: grid; gap: 20px; }
+@media (min-width: 860px) { .quotes { grid-template-columns: 1fr 1fr; } }
+.quote {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: clamp(22px, 3vw, 32px);
+  background: var(--washi-deep);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--crane);
+  border-radius: var(--radius);
+}
+.quote blockquote { margin: 0 0 18px; }
+.quote blockquote p { margin: 0; }
+.quote blockquote p::before { content: "\201C"; }
+.quote blockquote p::after { content: "\201D"; }
+.quote figcaption { margin-top: auto; font-size: 0.98rem; font-weight: 700; color: var(--band); }
 
 /* ========== components/lists.css ========== */
 
@@ -2195,6 +2218,8 @@ svg.ico.ico-48 { font-size: 48px; }
   white-space: nowrap;
 }
 
+.skill-plain { max-width: 72ch; margin: 0 0 16px; }
+
 .skill-tiles {
   list-style: none;
   margin: 0;
@@ -2233,7 +2258,7 @@ svg.ico.ico-48 { font-size: 48px; }
 
 .pubs-stats {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
   margin: 0 0 clamp(32px, 4vw, 48px);
 }
@@ -2245,6 +2270,7 @@ svg.ico.ico-48 { font-size: 48px; }
   border-top: 3px solid var(--band);
   border-radius: var(--radius);
 }
+@media (max-width: 559px) { .pubs-stats { gap: 8px; } .pubs-stats > div { padding: 14px 10px; } .pubs-stats dd { letter-spacing: 0.04em; } }
 .pubs-stats dt {
   font-family: var(--font-head);
   font-weight: 800;

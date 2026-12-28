@@ -20,6 +20,7 @@
 @import "components/cards.css";                     /* service and project cards */
 @import "components/info-cards.css";                /* plain cards: icon, heading, a few lines */
 @import "components/quick-facts.css";               /* two-column list of facts */
+@import "components/quotes.css";                    /* quotes from students */
 @import "components/lists.css";                     /* numbered points, tick lists */
 @import "components/tags.css";
 @import "components/breadcrumbs.css";
