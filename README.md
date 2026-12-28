@@ -16,7 +16,7 @@ It needs Python only, with nothing to install. It's safe to run any time. The on
 
 ```
 site/                         Everything that goes online
-  index.html, about.html, ...   the 14 pages, edit their content directly
+  index.html, about.html, ...   the 15 pages, edit their content directly
   assets/                       images, icons, scripts, and the finished stylesheet
     css/styles.css                built from src/styles, don't edit it
     js/main.js                    menu, FAQ, contact form, animations

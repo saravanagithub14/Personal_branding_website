@@ -40,7 +40,8 @@
 @import "pages/ai-workshops.css";
 @import "pages/blog.css";
 @import "pages/contact.css";
-@import "pages/reviews.css";                      /* the 3D ring of notes and the folded card */
+@import "pages/reviews.css";
+@import "pages/videos.css";                       /* the reels grid */                      /* the 3D ring of notes and the folded card */
 
 /* Effects: these adjust the styles above, so they come last */
 @import "effects/paper-texture.css";
